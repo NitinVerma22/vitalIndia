@@ -33,21 +33,21 @@ export function MotionReveal({
 
   const offset =
     direction === "up"
-      ? { y: 16, x: 0 }
+      ? { y: 14, x: 0 }
       : direction === "down"
-        ? { y: -16, x: 0 }
+        ? { y: -14, x: 0 }
         : direction === "left"
-          ? { x: 20, y: 0 }
+          ? { x: 16, y: 0 }
           : direction === "right"
-            ? { x: -20, y: 0 }
+            ? { x: -16, y: 0 }
             : { x: 0, y: 0 };
 
   return (
     <motion.div
       initial={{ opacity: 0, ...offset }}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
-      viewport={{ once: true, amount: "some" }}
-      transition={{ duration: 0.48, delay, ease: EASE_OUT_EXPO }}
+      viewport={{ once: true, amount: 0.01 }}
+      transition={{ duration: 0.42, delay, ease: EASE_OUT_EXPO }}
       className={className}
     >
       {children}
@@ -59,19 +59,19 @@ const staggerContainerVariants: Variants = {
   hidden: {},
   visible: {
     transition: {
-      staggerChildren: 0.07,
-      delayChildren: 0.04,
+      staggerChildren: 0.06,
+      delayChildren: 0.02,
     },
   },
 };
 
 const staggerItemVariants: Variants = {
-  hidden: { opacity: 0, y: 14 },
+  hidden: { opacity: 0, y: 12 },
   visible: {
     opacity: 1,
     y: 0,
     transition: {
-      duration: 0.45,
+      duration: 0.4,
       ease: EASE_OUT_EXPO,
     },
   },
@@ -80,9 +80,11 @@ const staggerItemVariants: Variants = {
 export function MotionStagger({
   children,
   className,
+  immediate = false,
 }: {
   children: ReactNode;
   className?: string;
+  immediate?: boolean;
 }) {
   const prefersReduced = useReducedMotion();
 
@@ -90,12 +92,25 @@ export function MotionStagger({
     return <div className={className}>{children}</div>;
   }
 
+  if (immediate) {
+    return (
+      <motion.div
+        variants={staggerContainerVariants}
+        initial="hidden"
+        animate="visible"
+        className={className}
+      >
+        {children}
+      </motion.div>
+    );
+  }
+
   return (
     <motion.div
       variants={staggerContainerVariants}
       initial="hidden"
       whileInView="visible"
-      viewport={{ once: true, amount: "some" }}
+      viewport={{ once: true, amount: 0.01 }}
       className={className}
     >
       {children}

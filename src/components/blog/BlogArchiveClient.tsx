@@ -139,6 +139,7 @@ export function BlogArchiveClient({ articles }: BlogArchiveClientProps) {
       {paginatedArticles.length > 0 ? (
         <MotionStagger
           key={`${selectedFilter}-${safePage}-${query}`}
+          immediate
           className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3"
         >
           {paginatedArticles.map((article) => (

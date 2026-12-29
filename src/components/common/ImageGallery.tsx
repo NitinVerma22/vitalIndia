@@ -83,6 +83,7 @@ export function ImageGallery({ items, enableFilter = false }: ImageGalleryProps)
       {/* Uniform 4:3 card grid — every card aligns cleanly across mobile, tablet, and desktop */}
       <MotionStagger
         key={selectedCategory}
+        immediate={enableFilter}
         className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4"
       >
         {filteredItems.map((item, idx) => (
