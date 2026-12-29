@@ -1,0 +1,32 @@
+{
+  "name": "vital-india-trust",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.0.1",
+    "framer-motion": "^12.6.0",
+    "lucide-react": "^0.511.0",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-hook-form": "^7.56.0",
+    "zod": "^3.24.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.14.0",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "eslint": "^9.24.0",
+    "eslint-config-next": "latest",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,369 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   VITAL INDIA TRUST — DUAL THEME DESIGN SYSTEM
+   Default: Nature-Inspired (Warm Cream, Deep Forest Green, Sage Green)
+   Alternate: Classic Heritage (White, Deep Navy, Warm Orange, Hover Blue)
+   ========================================================================== */
+
+:root,
+[data-theme="nature"] {
+  --bg-primary: #F7F4E9;
+  --bg-soft: #E6EBD9;
+  --bg-surface: #FFFFFF;
+  --bg-header: #F7F4E9;
+  --bg-hero: #F7F4E9;
+  --bg-intro: #FFFFFF;
+  --bg-causes: #F7F4E9;
+  --bg-approach: #E6EBD9;
+  --bg-impact: #FFFFFF;
+  --bg-stories: #F7F4E9;
+  --bg-gallery: #E6EBD9;
+
+  --brand-primary: #244B35;
+  --brand-secondary: #A8B99A;
+  --brand-hover: #1A3827;
+  --link-accent: #244B35;
+
+  --text-main: #343A32;
+  --text-heading: #244B35;
+  --text-muted: #737B70;
+  --border-subtle: #E4E5DA;
+
+  --accent-rule: #A8B99A;
+  --accent-icon: #244B35;
+  --badge-bg: #E6EBD9;
+  --badge-text: #244B35;
+  --pill-bg: #244B35;
+  --pill-text: #FFFFFF;
+
+  --cta-bg: #244B35;
+  --cta-text: #FFFFFF;
+  --cta-hover-bg: #1A3827;
+  --cta-hover-text: #FFFFFF;
+
+  --btn-secondary-bg: #FFFFFF;
+  --btn-secondary-border: #244B35;
+  --btn-secondary-text: #244B35;
+
+  --text-approach-heading: #244B35;
+  --text-approach-body: #343A32;
+  --text-approach-num: #244B35;
+  --border-approach: #C4D0B8;
+  --card-approach-bg: #FFFFFF;
+
+  --bg-donate-cta: #244B35;
+  --bg-donate-card: #244B35;
+  --text-donate-heading: #FFFFFF;
+  --text-donate-body: rgba(255, 255, 255, 0.86);
+  --donate-eyebrow: #A8B99A;
+  --donate-border: rgba(168, 185, 154, 0.35);
+  --donate-btn-bg: #F7F4E9;
+  --donate-btn-text: #244B35;
+  --donate-btn-hover-bg: #A8B99A;
+  --donate-btn-hover-text: #244B35;
+  --donate-btn-alt-border: rgba(247, 244, 233, 0.45);
+  --donate-btn-alt-text: #FFFFFF;
+
+  --bg-footer: #244B35;
+  --text-footer-heading: #A8B99A;
+  --text-footer-body: rgba(255, 255, 255, 0.88);
+  --text-footer-muted: #C9D4BF;
+  --border-footer: rgba(168, 185, 154, 0.25);
+  --footer-hover: #A8B99A;
+}
+
+[data-theme="classic"] {
+  --bg-primary: #FFFFFF;
+  --bg-soft: #F7F8F5;
+  --bg-surface: #FFFFFF;
+  --bg-header: #FFFFFF;
+  --bg-hero: #FFFFFF;
+  --bg-intro: #F7F8F5;
+  --bg-causes: #FFFFFF;
+  --bg-approach: #16324F;
+  --bg-impact: #F7F8F5;
+  --bg-stories: #FFFFFF;
+  --bg-gallery: #F7F8F5;
+
+  --brand-primary: #16324F;
+  --brand-secondary: #F9A032;
+  --brand-hover: #086ABD;
+  --link-accent: #086ABD;
+
+  --text-main: #252525;
+  --text-heading: #16324F;
+  --text-muted: #707070;
+  --border-subtle: #E9E9E9;
+
+  --accent-rule: #F9A032;
+  --accent-icon: #F9A032;
+  --badge-bg: #F9A032;
+  --badge-text: #16324F;
+  --pill-bg: #F9A032;
+  --pill-text: #16324F;
+
+  --cta-bg: #F9A032;
+  --cta-text: #16324F;
+  --cta-hover-bg: #086ABD;
+  --cta-hover-text: #FFFFFF;
+
+  --btn-secondary-bg: #FFFFFF;
+  --btn-secondary-border: #16324F;
+  --btn-secondary-text: #16324F;
+
+  --text-approach-heading: #FFFFFF;
+  --text-approach-body: rgba(255, 255, 255, 0.82);
+  --text-approach-num: #F9A032;
+  --border-approach: rgba(255, 255, 255, 0.16);
+  --card-approach-bg: rgba(255, 255, 255, 0.05);
+
+  --bg-donate-cta: #FFFFFF;
+  --bg-donate-card: #F7F8F5;
+  --text-donate-heading: #16324F;
+  --text-donate-body: #707070;
+  --donate-eyebrow: #16324F;
+  --donate-border: #E9E9E9;
+  --donate-btn-bg: #F9A032;
+  --donate-btn-text: #16324F;
+  --donate-btn-hover-bg: #086ABD;
+  --donate-btn-hover-text: #FFFFFF;
+  --donate-btn-alt-border: #16324F;
+  --donate-btn-alt-text: #16324F;
+
+  --bg-footer: #16324F;
+  --text-footer-heading: #F9A032;
+  --text-footer-body: rgba(255, 255, 255, 0.82);
+  --text-footer-muted: rgba(255, 255, 255, 0.72);
+  --border-footer: rgba(255, 255, 255, 0.15);
+  --footer-hover: #F9A032;
+}
+
+@theme inline {
+  --font-sans: var(--font-open-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+
+  --color-theme-bg: var(--bg-primary);
+  --color-theme-soft: var(--bg-soft);
+  --color-theme-surface: var(--bg-surface);
+  --color-theme-header: var(--bg-header);
+  --color-theme-hero: var(--bg-hero);
+  --color-theme-intro: var(--bg-intro);
+  --color-theme-causes: var(--bg-causes);
+  --color-theme-approach: var(--bg-approach);
+  --color-theme-impact: var(--bg-impact);
+  --color-theme-stories: var(--bg-stories);
+  --color-theme-gallery: var(--bg-gallery);
+
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-hover: var(--brand-hover);
+  --color-link-accent: var(--link-accent);
+
+  --color-theme-text: var(--text-main);
+  --color-theme-heading: var(--text-heading);
+  --color-theme-muted: var(--text-muted);
+  --color-theme-border: var(--border-subtle);
+
+  --color-accent-rule: var(--accent-rule);
+  --color-accent-icon: var(--accent-icon);
+  --color-badge-bg: var(--badge-bg);
+  --color-badge-text: var(--badge-text);
+  --color-pill-bg: var(--pill-bg);
+  --color-pill-text: var(--pill-text);
+
+  --color-cta-bg: var(--cta-bg);
+  --color-cta-text: var(--cta-text);
+  --color-cta-hover-bg: var(--cta-hover-bg);
+  --color-cta-hover-text: var(--cta-hover-text);
+
+  --color-footer-bg: var(--bg-footer);
+  --color-footer-heading: var(--text-footer-heading);
+  --color-footer-muted: var(--text-footer-muted);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-main);
+    font-family: var(--font-open-sans), ui-sans-serif, system-ui, sans-serif;
+    line-height: 1.7;
+    overflow-x: clip;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+    color: var(--text-heading);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand-primary);
+    outline-offset: 3px;
+  }
+}
+
+.heading-hero {
+  font-size: clamp(1.95rem, 1.35rem + 2.4vw, 3.25rem);
+  line-height: 1.13;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.heading-page {
+  font-size: clamp(1.85rem, 1.3rem + 2vw, 2.85rem);
+  line-height: 1.16;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.heading-section {
+  font-size: clamp(1.5rem, 1.18rem + 1.35vw, 2.25rem);
+  line-height: 1.22;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+}
+
+.container-editorial {
+  width: 100%;
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1.25rem, 4vw, 2.5rem);
+  padding-right: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.btn-primary-cta {
+  background-color: var(--cta-bg);
+  color: var(--cta-text);
+  transition: background-color 0.22s ease, color 0.22s ease, transform 0.2s ease, box-shadow 0.22s ease;
+}
+
+.btn-primary-cta:hover {
+  background-color: var(--cta-hover-bg);
+  color: var(--cta-hover-text);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -10px rgba(36, 75, 53, 0.45);
+}
+
+.btn-primary-cta:active {
+  transform: translateY(0) scale(0.985);
+}
+
+.btn-secondary-cta {
+  background-color: var(--btn-secondary-bg);
+  border: 1px solid var(--btn-secondary-border);
+  color: var(--btn-secondary-text);
+  transition: background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease, transform 0.2s ease;
+}
+
+[data-theme="nature"] .btn-secondary-cta:hover {
+  background-color: #E6EBD9;
+  color: #244B35;
+  transform: translateY(-1px);
+}
+
+[data-theme="classic"] .btn-secondary-cta:hover {
+  background-color: #16324F;
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.btn-secondary-cta:active {
+  transform: translateY(0) scale(0.985);
+}
+
+.btn-donate-section {
+  background-color: var(--donate-btn-bg);
+  color: var(--donate-btn-text);
+  transition: background-color 0.22s ease, color 0.22s ease, transform 0.2s ease, box-shadow 0.22s ease;
+}
+
+.btn-donate-section:hover {
+  background-color: var(--donate-btn-hover-bg);
+  color: var(--donate-btn-hover-text);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.28);
+}
+
+.btn-donate-section:active {
+  transform: translateY(0) scale(0.985);
+}
+
+.btn-donate-section-alt {
+  border: 1px solid var(--donate-btn-alt-border);
+  color: var(--donate-btn-alt-text);
+  transition: background-color 0.22s ease, color 0.22s ease, transform 0.2s ease;
+}
+
+[data-theme="nature"] .btn-donate-section-alt:hover {
+  background-color: rgba(247, 244, 233, 0.14);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+[data-theme="classic"] .btn-donate-section-alt:hover {
+  background-color: #16324F;
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.card-interactive {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s ease,
+    border-color 0.28s ease;
+}
+
+@media (hover: hover) {
+  .card-interactive:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px -18px rgba(36, 75, 53, 0.24);
+  }
+}
+
+.link-editorial {
+  position: relative;
+}
+
+.link-editorial::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1.5px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.link-editorial:hover::after,
+.link-editorial:focus-visible::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-primary-cta:hover,
+  .btn-secondary-cta:hover,
+  .btn-donate-section:hover,
+  .btn-donate-section-alt:hover,
+  .card-interactive:hover {
+    transform: none;
+  }
+  .link-editorial::after {
+    transition: none;
+  }
+}
