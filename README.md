@@ -8,7 +8,8 @@ Official Next.js App Router website for **Vital India Trust** (`https://vitalind
 - **Styling**: Tailwind CSS v4 with Poppins (`next/font/google`) & Open Sans
 - **Validation & Forms**: React Hook Form + Zod (`@hookform/resolvers`)
 - **UI & Motion**: Lucide React icons + Framer Motion (with `prefers-reduced-motion` support)
-- **Images**: `next/image` with verified `https://vitalindia.co/wp-content/uploads/2026/07/...` assets
+- **Theme**: Nature-inspired Forest Green (`#244B35`), Warm Cream (`#F7F4E9`), and Sage Green (`#A8B99A` / `#E6EBD9`)
+- **Images**: `next/image` serving local copies of all 20 verified organization assets under `public/images/` for fast loading
 
 ## Routes Implemented
 

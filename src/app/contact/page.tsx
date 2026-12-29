@@ -28,68 +28,68 @@ export default function ContactPage() {
         tone="primary"
       />
 
-      <section className="bg-theme-surface py-14 md:py-20">
+      <section className="bg-white py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-10">
             {/* Contact Information & Map Placeholder */}
-            <MotionReveal className="space-y-6 lg:col-span-5">
-              <div className="rounded-md border border-theme-border bg-theme-bg p-6 sm:p-7">
-                <span className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.14em] text-link-accent">
+            <MotionReveal className="space-y-5 lg:col-span-5">
+              <div className="rounded-md border border-[#E4E5DA] bg-[#F7F4E9] p-6">
+                <span className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.14em] text-[#244B35]">
                   Official Contact Details
                 </span>
-                <h2 className="mt-2 font-[family-name:var(--font-poppins)] text-xl font-semibold text-theme-heading">
+                <h2 className="mt-2 font-[family-name:var(--font-poppins)] text-xl font-semibold text-[#244B35]">
                   Connect With Vital India Trust
                 </h2>
-                <p className="mt-2.5 text-sm leading-relaxed text-theme-muted">
+                <p className="mt-2 text-sm leading-relaxed text-[#737B70]">
                   In keeping with our factual accuracy standards, direct address, telephone,
                   and public email details will be published once confirmed by Vital India
                   Trust. Please use the enquiry form for all messages.
                 </p>
 
-                <ul className="mt-6 space-y-4 border-t border-theme-border pt-5">
+                <ul className="mt-5 space-y-3.5 border-t border-[#E4E5DA] pt-4">
                   <li className="flex items-start gap-3">
-                    <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-accent-icon" aria-hidden="true" />
+                    <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#244B35]" aria-hidden="true" />
                     <div>
-                      <div className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-wide text-theme-heading">
+                      <div className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-wide text-[#244B35]">
                         {SITE_CONFIG.contactPlaceholders.addressLabel}
                       </div>
-                      <p className="mt-0.5 text-sm text-theme-muted">
+                      <p className="mt-0.5 text-sm text-[#737B70]">
                         {SITE_CONFIG.contactPlaceholders.addressValue}
                       </p>
                     </div>
                   </li>
 
                   <li className="flex items-start gap-3">
-                    <Mail className="mt-0.5 h-5 w-5 shrink-0 text-accent-icon" aria-hidden="true" />
+                    <Mail className="mt-0.5 h-5 w-5 shrink-0 text-[#244B35]" aria-hidden="true" />
                     <div>
-                      <div className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-wide text-theme-heading">
+                      <div className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-wide text-[#244B35]">
                         {SITE_CONFIG.contactPlaceholders.emailLabel}
                       </div>
-                      <p className="mt-0.5 text-sm text-theme-muted">
+                      <p className="mt-0.5 text-sm text-[#737B70]">
                         {SITE_CONFIG.contactPlaceholders.emailValue}
                       </p>
                     </div>
                   </li>
 
                   <li className="flex items-start gap-3">
-                    <Phone className="mt-0.5 h-5 w-5 shrink-0 text-accent-icon" aria-hidden="true" />
+                    <Phone className="mt-0.5 h-5 w-5 shrink-0 text-[#244B35]" aria-hidden="true" />
                     <div>
-                      <div className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-wide text-theme-heading">
+                      <div className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-wide text-[#244B35]">
                         {SITE_CONFIG.contactPlaceholders.phoneLabel}
                       </div>
-                      <p className="mt-0.5 text-sm text-theme-muted">
+                      <p className="mt-0.5 text-sm text-[#737B70]">
                         {SITE_CONFIG.contactPlaceholders.phoneValue}
                       </p>
                     </div>
                   </li>
 
                   <li className="flex items-start gap-3">
-                    <Clock className="mt-0.5 h-5 w-5 shrink-0 text-accent-icon" aria-hidden="true" />
+                    <Clock className="mt-0.5 h-5 w-5 shrink-0 text-[#244B35]" aria-hidden="true" />
                     <div>
-                      <div className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-wide text-theme-heading">
+                      <div className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-wide text-[#244B35]">
                         {SITE_CONFIG.contactPlaceholders.hoursLabel}
                       </div>
-                      <p className="mt-0.5 text-sm text-theme-muted">
+                      <p className="mt-0.5 text-sm text-[#737B70]">
                         {SITE_CONFIG.contactPlaceholders.hoursValue}
                       </p>
                     </div>
@@ -97,27 +97,27 @@ export default function ContactPage() {
                 </ul>
               </div>
 
-              {/* Map Placeholder (verified address unavailable) */}
+              {/* Map Placeholder */}
               <div
                 aria-label="Office location map placeholder"
-                className="flex flex-col items-start justify-between rounded-md border border-dashed border-brand-primary/35 bg-theme-soft/60 p-6"
+                className="flex flex-col items-start justify-between rounded-md border border-dashed border-[#244B35]/35 bg-[#E6EBD9]/60 p-5"
               >
-                <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-theme-heading">
-                  <MapPin className="h-4 w-4 text-accent-icon" aria-hidden="true" />
+                <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#244B35]">
+                  <MapPin className="h-4 w-4 text-[#244B35]" aria-hidden="true" />
                   Map Placeholder
                 </div>
-                <p className="mt-2.5 text-xs leading-relaxed text-theme-muted">
+                <p className="mt-2 text-xs leading-relaxed text-[#737B70]">
                   An interactive location map is reserved here pending official confirmation
                   of Vital India Trust’s verified public office coordinates and address.
                 </p>
               </div>
 
               {/* Donation Enquiry Cross-Link */}
-              <div className="card-interactive rounded-md border border-[var(--donate-border)] bg-[var(--bg-donate-card)] p-6">
-                <h3 className="font-[family-name:var(--font-poppins)] text-base font-semibold text-[var(--text-donate-heading)]">
+              <div className="card-interactive rounded-md border border-[#A8B99A]/35 bg-[#244B35] p-6">
+                <h3 className="font-[family-name:var(--font-poppins)] text-base font-semibold text-white">
                   Interested in Supporting a Specific Programme?
                 </h3>
-                <p className="mt-2 text-xs leading-relaxed text-[var(--text-donate-body)]">
+                <p className="mt-2 text-xs leading-relaxed text-white/85">
                   Explore our dedicated Donation page to review transparency commitments or
                   submit a programme-specific support enquiry.
                 </p>
@@ -138,14 +138,14 @@ export default function ContactPage() {
             <MotionReveal delay={0.08} className="lg:col-span-7">
               <ContactForm />
 
-              <div className="mt-5 flex items-start gap-3 rounded-md border border-theme-border bg-theme-bg p-4 text-xs leading-relaxed text-theme-muted">
-                <Info className="mt-0.5 h-4 w-4 shrink-0 text-accent-icon" aria-hidden="true" />
+              <div className="mt-4 flex items-start gap-3 rounded-md border border-[#E4E5DA] bg-[#F7F4E9] p-4 text-xs leading-relaxed text-[#737B70]">
+                <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#244B35]" aria-hidden="true" />
                 <p>
-                  <strong className="font-semibold text-theme-heading">
+                  <strong className="font-semibold text-[#244B35]">
                     Technical Integration Documentation:
                   </strong>{" "}
                   Submissions post securely to{" "}
-                  <code className="rounded bg-theme-surface px-1.5 py-0.5 text-theme-heading">
+                  <code className="rounded bg-white px-1.5 py-0.5 text-[#244B35]">
                     /api/contact/
                   </code>{" "}
                   for Zod server-side validation and email transport routing once production

@@ -53,12 +53,12 @@ export default function HomePage() {
       <HeroSection />
 
       {/* SECTION 2 — INTRODUCTION */}
-      <section className="border-b border-theme-border bg-theme-intro py-16 md:py-24">
+      <section className="border-b border-[#E4E5DA] bg-white py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
-          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
+          <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
             <MotionReveal direction="right" className="lg:col-span-5">
-              <figure className="card-interactive group overflow-hidden rounded-md border border-theme-border bg-theme-bg">
-                <div className="relative aspect-[5/6] w-full overflow-hidden">
+              <figure className="card-interactive group overflow-hidden rounded-md border border-[#E4E5DA] bg-[#F7F4E9]">
+                <div className="relative aspect-[4/3] w-full overflow-hidden">
                   <Image
                     src={introImage.url}
                     alt={introImage.alt}
@@ -67,7 +67,7 @@ export default function HomePage() {
                     className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                   />
                 </div>
-                <figcaption className="border-t border-theme-border bg-theme-surface px-4 py-3 text-xs text-theme-muted">
+                <figcaption className="border-t border-[#E4E5DA] bg-white px-4 py-2.5 text-xs text-[#737B70]">
                   {introImage.caption}
                 </figcaption>
               </figure>
@@ -78,19 +78,19 @@ export default function HomePage() {
                 eyebrow="WHO WE ARE"
                 title="Change Begins With Opportunity"
               />
-              <p className="mt-5 text-base leading-relaxed text-theme-text md:text-[1.0625rem]">
+              <p className="mt-4 text-base leading-relaxed text-[#343A32] md:text-[1.05rem]">
                 Every community deserves the opportunity to grow, learn and thrive. We work
                 with people and local communities to understand their needs and support
                 meaningful, sustainable development.
               </p>
-              <p className="mt-4 text-base leading-relaxed text-theme-muted">
+              <p className="mt-3 text-base leading-relaxed text-[#737B70]">
                 From village community centres and adult literacy circles to preventive
                 vaccination camps, parent counselling, clean water access, and winter relief,
                 Vital India Trust focuses on practical initiatives shaped alongside local
                 families.
               </p>
 
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-5">
+              <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-5">
                 <Link
                   href="/about/"
                   className="btn-primary-cta group inline-flex w-full items-center justify-center gap-2 rounded-[4px] px-6 py-3 font-[family-name:var(--font-poppins)] text-sm font-semibold sm:w-auto"
@@ -103,7 +103,7 @@ export default function HomePage() {
                 </Link>
                 <Link
                   href="/arif/"
-                  className="link-editorial group inline-flex items-center justify-center gap-1.5 py-2 font-[family-name:var(--font-poppins)] text-sm font-semibold text-theme-heading transition-colors hover:text-link-accent sm:justify-start"
+                  className="link-editorial group inline-flex items-center justify-center gap-1.5 py-2 font-[family-name:var(--font-poppins)] text-sm font-semibold text-[#244B35] transition-colors hover:text-[#1A3827] sm:justify-start"
                 >
                   Read Our Family Mission
                   <ArrowRight
@@ -118,10 +118,10 @@ export default function HomePage() {
       </section>
 
       {/* SECTION 3 — OUR CAUSES */}
-      <section className="border-b border-theme-border bg-theme-causes py-16 md:py-24">
+      <section className="border-b border-[#E4E5DA] bg-[#F7F4E9] py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <MotionReveal>
-            <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+            <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
               <SectionHeading
                 eyebrow="OUR CAUSES"
                 title="Programmes Rooted in Practical Support"
@@ -129,7 +129,7 @@ export default function HomePage() {
               />
               <Link
                 href="/causes/"
-                className="link-editorial group inline-flex shrink-0 items-center gap-1.5 self-start font-[family-name:var(--font-poppins)] text-sm font-semibold text-theme-heading transition-colors hover:text-link-accent sm:self-auto"
+                className="link-editorial group inline-flex shrink-0 items-center gap-1.5 self-start font-[family-name:var(--font-poppins)] text-sm font-semibold text-[#244B35] transition-colors hover:text-[#1A3827] sm:self-auto"
               >
                 View All Programmes
                 <ArrowRight
@@ -140,7 +140,7 @@ export default function HomePage() {
             </div>
           </MotionReveal>
 
-          <div className="mt-10 space-y-6">
+          <div className="mt-8 space-y-6">
             <MotionStagger className="grid grid-cols-1 gap-6 lg:grid-cols-2">
               {topCauses.map((programme) => (
                 <MotionItem key={programme.slug} className="h-full">
@@ -161,7 +161,7 @@ export default function HomePage() {
       </section>
 
       {/* SECTION 4 — OUR APPROACH */}
-      <section className="border-b border-theme-border bg-theme-approach py-16 md:py-24">
+      <section className="border-b border-[#E4E5DA] bg-[#E6EBD9] py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <MotionReveal>
             <SectionHeading
@@ -172,17 +172,17 @@ export default function HomePage() {
             />
           </MotionReveal>
 
-          <MotionStagger className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
+          <MotionStagger className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-3">
             {APPROACH_PILLARS.map((pillar) => (
               <MotionItem key={pillar.number} className="h-full">
-                <div className="card-interactive h-full rounded-md border border-[var(--border-approach)] bg-[var(--card-approach-bg)] p-6 sm:p-7">
-                  <div className="font-[family-name:var(--font-poppins)] text-3xl font-bold text-[var(--text-approach-num)]">
+                <div className="card-interactive h-full rounded-md border border-[#C4D0B8] bg-white p-6">
+                  <div className="font-[family-name:var(--font-poppins)] text-2xl font-bold text-[#244B35]">
                     {pillar.number}
                   </div>
-                  <h3 className="mt-3 font-[family-name:var(--font-poppins)] text-xl font-semibold text-[var(--text-approach-heading)]">
+                  <h3 className="mt-2.5 font-[family-name:var(--font-poppins)] text-lg font-semibold text-[#244B35]">
                     {pillar.title}
                   </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-[var(--text-approach-body)]">
+                  <p className="mt-2 text-sm leading-relaxed text-[#343A32]">
                     {pillar.description}
                   </p>
                 </div>
@@ -196,10 +196,10 @@ export default function HomePage() {
       <ImpactSection />
 
       {/* SECTION 6 — FEATURED STORIES */}
-      <section className="border-b border-theme-border bg-theme-stories py-16 md:py-24">
+      <section className="border-b border-[#E4E5DA] bg-[#F7F4E9] py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <MotionReveal>
-            <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+            <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
               <SectionHeading
                 eyebrow="FEATURED STORIES"
                 title="Stories from the Communities We Serve"
@@ -207,7 +207,7 @@ export default function HomePage() {
               />
               <Link
                 href="/blog/"
-                className="link-editorial group inline-flex shrink-0 items-center gap-1.5 self-start font-[family-name:var(--font-poppins)] text-sm font-semibold text-theme-heading transition-colors hover:text-link-accent sm:self-auto"
+                className="link-editorial group inline-flex shrink-0 items-center gap-1.5 self-start font-[family-name:var(--font-poppins)] text-sm font-semibold text-[#244B35] transition-colors hover:text-[#1A3827] sm:self-auto"
               >
                 Read All Stories
                 <ArrowRight
@@ -218,7 +218,7 @@ export default function HomePage() {
             </div>
           </MotionReveal>
 
-          <MotionStagger className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+          <MotionStagger className="mt-7 grid grid-cols-1 gap-6 md:grid-cols-2">
             {featuredStories.map((story) => (
               <MotionItem key={story.slug} className="h-full">
                 <ArticleCard article={story} />
@@ -229,7 +229,7 @@ export default function HomePage() {
       </section>
 
       {/* SECTION 7 — GALLERY */}
-      <section className="bg-theme-gallery py-16 md:py-24">
+      <section className="bg-[#E6EBD9] py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <MotionReveal>
             <SectionHeading
@@ -239,7 +239,7 @@ export default function HomePage() {
             />
           </MotionReveal>
 
-          <div className="mt-10">
+          <div className="mt-7">
             <ImageGallery items={GALLERY_ITEMS} />
           </div>
         </div>

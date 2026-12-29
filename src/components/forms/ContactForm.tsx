@@ -74,25 +74,25 @@ export function ContactForm() {
   };
 
   return (
-    <div className="rounded-md border border-theme-border bg-theme-surface p-6 sm:p-8">
-      <h2 className="font-[family-name:var(--font-poppins)] text-xl font-semibold text-theme-heading">
+    <div className="rounded-md border border-[#E4E5DA] bg-white p-6 sm:p-8">
+      <h2 className="font-[family-name:var(--font-poppins)] text-xl font-semibold text-[#244B35]">
         Send an Enquiry
       </h2>
-      <p className="mt-1.5 text-sm text-theme-muted">
-        Fields marked with <span className="font-semibold text-theme-heading">*</span> are
+      <p className="mt-1.5 text-sm text-[#737B70]">
+        Fields marked with <span className="font-semibold text-[#244B35]">*</span> are
         required.
       </p>
 
       {submitState.status === "success" && (
         <div
           role="status"
-          className="mt-6 flex items-start gap-3 rounded-md border border-brand-primary/20 bg-theme-soft/65 p-4 text-sm text-theme-heading"
+          className="mt-5 flex items-start gap-3 rounded-md border border-[#244B35]/20 bg-[#E6EBD9]/70 p-4 text-sm text-[#244B35]"
         >
-          <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent-icon" aria-hidden="true" />
+          <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#244B35]" aria-hidden="true" />
           <div>
             <p className="font-semibold">{submitState.message}</p>
             {submitState.deliveryMode === "pending_email_transport" && (
-              <p className="mt-1.5 text-xs text-theme-muted">
+              <p className="mt-1.5 text-xs text-[#737B70]">
                 Integration note: Your enquiry passed API validation cleanly; live inbox
                 delivery activates once Vital India Trust configures an SMTP or transactional
                 email provider in environment settings.
@@ -105,14 +105,14 @@ export function ContactForm() {
       {submitState.status === "error" && (
         <div
           role="alert"
-          className="mt-6 flex items-start gap-3 rounded-md border border-red-200 bg-red-50 p-4 text-sm text-red-900"
+          className="mt-5 flex items-start gap-3 rounded-md border border-red-200 bg-red-50 p-4 text-sm text-red-900"
         >
           <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-red-700" aria-hidden="true" />
           <p>{submitState.message}</p>
         </div>
       )}
 
-      <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-6 space-y-5">
+      <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-5 space-y-4">
         <div className="hidden" aria-hidden="true">
           <label htmlFor="contact-website">Leave empty</label>
           <input
@@ -124,11 +124,11 @@ export function ContactForm() {
           />
         </div>
 
-        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           <div>
             <label
               htmlFor="contact-name"
-              className="block font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.06em] text-theme-heading"
+              className="block font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.06em] text-[#244B35]"
             >
               Your Name <span aria-hidden="true">*</span>
             </label>
@@ -140,10 +140,10 @@ export function ContactForm() {
               aria-describedby={errors.name ? "contact-name-error" : undefined}
               placeholder="Enter your full name"
               {...register("name")}
-              className="mt-2 w-full rounded-[4px] border border-theme-border bg-theme-surface px-3.5 py-2.5 text-sm text-theme-text placeholder:text-theme-muted/80 focus:border-brand-primary focus:outline-none"
+              className="mt-1.5 w-full rounded-[4px] border border-[#E4E5DA] bg-white px-3.5 py-2.5 text-sm text-[#343A32] placeholder:text-[#737B70]/80 focus:border-[#244B35] focus:outline-none"
             />
             {errors.name && (
-              <p id="contact-name-error" className="mt-1.5 text-xs text-red-700">
+              <p id="contact-name-error" className="mt-1 text-xs text-red-700">
                 {errors.name.message}
               </p>
             )}
@@ -152,7 +152,7 @@ export function ContactForm() {
           <div>
             <label
               htmlFor="contact-email"
-              className="block font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.06em] text-theme-heading"
+              className="block font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.06em] text-[#244B35]"
             >
               Your Email <span aria-hidden="true">*</span>
             </label>
@@ -164,10 +164,10 @@ export function ContactForm() {
               aria-describedby={errors.email ? "contact-email-error" : undefined}
               placeholder="you@example.com"
               {...register("email")}
-              className="mt-2 w-full rounded-[4px] border border-theme-border bg-theme-surface px-3.5 py-2.5 text-sm text-theme-text placeholder:text-theme-muted/80 focus:border-brand-primary focus:outline-none"
+              className="mt-1.5 w-full rounded-[4px] border border-[#E4E5DA] bg-white px-3.5 py-2.5 text-sm text-[#343A32] placeholder:text-[#737B70]/80 focus:border-[#244B35] focus:outline-none"
             />
             {errors.email && (
-              <p id="contact-email-error" className="mt-1.5 text-xs text-red-700">
+              <p id="contact-email-error" className="mt-1 text-xs text-red-700">
                 {errors.email.message}
               </p>
             )}
@@ -177,7 +177,7 @@ export function ContactForm() {
         <div>
           <label
             htmlFor="contact-subject"
-            className="block font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.06em] text-theme-heading"
+            className="block font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.06em] text-[#244B35]"
           >
             Subject <span aria-hidden="true">*</span>
           </label>
@@ -188,10 +188,10 @@ export function ContactForm() {
             aria-describedby={errors.subject ? "contact-subject-error" : undefined}
             placeholder="Programme enquiry, volunteering, or partnership"
             {...register("subject")}
-            className="mt-2 w-full rounded-[4px] border border-theme-border bg-theme-surface px-3.5 py-2.5 text-sm text-theme-text placeholder:text-theme-muted/80 focus:border-brand-primary focus:outline-none"
+            className="mt-1.5 w-full rounded-[4px] border border-[#E4E5DA] bg-white px-3.5 py-2.5 text-sm text-[#343A32] placeholder:text-[#737B70]/80 focus:border-[#244B35] focus:outline-none"
           />
           {errors.subject && (
-            <p id="contact-subject-error" className="mt-1.5 text-xs text-red-700">
+            <p id="contact-subject-error" className="mt-1 text-xs text-red-700">
               {errors.subject.message}
             </p>
           )}
@@ -200,46 +200,46 @@ export function ContactForm() {
         <div>
           <label
             htmlFor="contact-message"
-            className="block font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.06em] text-theme-heading"
+            className="block font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.06em] text-[#244B35]"
           >
-            Your Message <span className="font-normal text-theme-muted">(Optional)</span>
+            Your Message <span className="font-normal text-[#737B70]">(Optional)</span>
           </label>
           <textarea
             id="contact-message"
-            rows={5}
+            rows={4}
             aria-invalid={Boolean(errors.message)}
             aria-describedby={errors.message ? "contact-message-error" : undefined}
             placeholder="Share how you would like to connect with Vital India Trust..."
             {...register("message")}
-            className="mt-2 w-full rounded-[4px] border border-theme-border bg-theme-surface px-3.5 py-2.5 text-sm text-theme-text placeholder:text-theme-muted/80 focus:border-brand-primary focus:outline-none"
+            className="mt-1.5 w-full rounded-[4px] border border-[#E4E5DA] bg-white px-3.5 py-2.5 text-sm text-[#343A32] placeholder:text-[#737B70]/80 focus:border-[#244B35] focus:outline-none"
           />
           {errors.message && (
-            <p id="contact-message-error" className="mt-1.5 text-xs text-red-700">
+            <p id="contact-message-error" className="mt-1 text-xs text-red-700">
               {errors.message.message}
             </p>
           )}
         </div>
 
         <div>
-          <label className="flex items-start gap-3 text-xs leading-relaxed text-theme-text">
+          <label className="flex items-start gap-3 text-xs leading-relaxed text-[#343A32]">
             <input
               type="checkbox"
               aria-invalid={Boolean(errors.consent)}
               aria-describedby={errors.consent ? "contact-consent-error" : undefined}
               {...register("consent")}
-              className="mt-0.5 h-4 w-4 rounded border-theme-border accent-brand-primary"
+              className="mt-0.5 h-4 w-4 rounded border-[#E4E5DA] accent-[#244B35]"
             />
             <span>
               I consent to Vital India Trust storing and reviewing the details submitted in this
               form in accordance with the{" "}
-              <Link href="/privacy-policy/" className="font-semibold text-link-accent hover:underline">
+              <Link href="/privacy-policy/" className="font-semibold text-[#244B35] hover:underline">
                 Privacy Policy
               </Link>{" "}
               so the team can respond to my enquiry. <span aria-hidden="true">*</span>
             </span>
           </label>
           {errors.consent && (
-            <p id="contact-consent-error" className="mt-1.5 text-xs text-red-700">
+            <p id="contact-consent-error" className="mt-1 text-xs text-red-700">
               {errors.consent.message}
             </p>
           )}
@@ -248,7 +248,7 @@ export function ContactForm() {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="btn-primary-cta inline-flex items-center gap-2 rounded-[4px] px-6 py-3.5 font-[family-name:var(--font-poppins)] text-sm font-semibold disabled:cursor-not-allowed disabled:opacity-60"
+          className="btn-primary-cta inline-flex w-full items-center justify-center gap-2 rounded-[4px] px-6 py-3.5 font-[family-name:var(--font-poppins)] text-sm font-semibold disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
         >
           {isSubmitting ? (
             <>

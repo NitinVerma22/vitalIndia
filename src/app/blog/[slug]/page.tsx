@@ -79,9 +79,9 @@ export default async function ArticleDetailPage({ params }: ArticlePageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
-      <article className="bg-theme-surface">
+      <article className="bg-white">
         {/* Header Band */}
-        <header className="border-b border-theme-border bg-theme-bg py-10 md:py-14">
+        <header className="border-b border-[#E4E5DA] bg-[#F7F4E9] py-8 md:py-12">
           <div className="container-editorial max-w-4xl">
             <Breadcrumbs
               items={[
@@ -106,29 +106,29 @@ export default async function ArticleDetailPage({ params }: ArticlePageProps) {
               {article.secondaryCategorySlug && article.secondaryCategoryLabel && (
                 <Link
                   href={`/category/${article.secondaryCategorySlug}/`}
-                  className="rounded-[3px] border border-theme-border bg-theme-surface px-3 py-1 font-[family-name:var(--font-poppins)] font-medium text-theme-heading transition-colors hover:border-brand-primary hover:bg-theme-soft"
+                  className="rounded-[3px] border border-[#E4E5DA] bg-white px-3 py-1 font-[family-name:var(--font-poppins)] font-medium text-[#244B35] transition-colors hover:border-[#244B35] hover:bg-[#E6EBD9]"
                 >
                   {article.secondaryCategoryLabel}
                 </Link>
               )}
             </div>
 
-            <h1 className="heading-page mt-4 break-words text-theme-heading">
+            <h1 className="heading-page mt-4 break-words text-[#244B35]">
               {article.title}
             </h1>
 
-            <p className="mt-4 text-base leading-relaxed text-theme-muted sm:text-lg">
+            <p className="mt-3 text-base leading-relaxed text-[#737B70] sm:text-lg">
               {article.excerpt}
             </p>
 
-            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-theme-border pt-4 text-xs text-theme-muted">
+            <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-[#E4E5DA] pt-4 text-xs text-[#737B70]">
               <span className="inline-flex items-center gap-1.5">
-                <Calendar className="h-4 w-4 text-accent-icon" aria-hidden="true" />
+                <Calendar className="h-4 w-4 text-[#244B35]" aria-hidden="true" />
                 <span>{article.eventDateLabel}</span>
               </span>
               {article.location && (
                 <span className="inline-flex items-center gap-1.5">
-                  <MapPin className="h-4 w-4 text-accent-icon" aria-hidden="true" />
+                  <MapPin className="h-4 w-4 text-[#244B35]" aria-hidden="true" />
                   <span>{article.location}</span>
                 </span>
               )}
@@ -137,17 +137,10 @@ export default async function ArticleDetailPage({ params }: ArticlePageProps) {
         </header>
 
         {/* Story Body & Related Programme */}
-        <div className="container-editorial py-12 md:py-16">
+        <div className="container-editorial py-10 md:py-12">
           <div className="mx-auto max-w-4xl">
-            <figure className="overflow-hidden rounded-md border border-theme-border bg-theme-soft">
-              <div
-                className={cn(
-                  "relative w-full",
-                  article.image.orientation === "portrait"
-                    ? "aspect-[4/5] max-h-[540px]"
-                    : "aspect-[16/10]"
-                )}
-              >
+            <figure className="overflow-hidden rounded-md border border-[#E4E5DA] bg-[#E6EBD9]">
+              <div className="relative aspect-[16/10] w-full">
                 <Image
                   src={article.image.url}
                   alt={article.image.alt}
@@ -161,36 +154,36 @@ export default async function ArticleDetailPage({ params }: ArticlePageProps) {
                 />
               </div>
               {article.image.caption && (
-                <figcaption className="border-t border-theme-border bg-theme-surface px-5 py-3 text-xs text-theme-muted">
+                <figcaption className="border-t border-[#E4E5DA] bg-white px-5 py-3 text-xs text-[#737B70]">
                   {article.image.caption}
                 </figcaption>
               )}
             </figure>
 
-            <div className="mt-10 grid grid-cols-1 gap-10 lg:grid-cols-12">
+            <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-12">
               {/* Main Copy */}
-              <MotionReveal className="space-y-5 lg:col-span-8">
+              <MotionReveal className="space-y-4 lg:col-span-8">
                 {article.paragraphs.map((paragraph, idx) => (
                   <p
                     key={idx}
-                    className="text-base leading-[1.8] text-theme-text"
+                    className="text-base leading-[1.78] text-[#343A32]"
                   >
                     {paragraph}
                   </p>
                 ))}
 
-                <div className="mt-8 rounded-md border border-theme-border bg-theme-bg p-5 sm:p-6">
-                  <h2 className="font-[family-name:var(--font-poppins)] text-sm font-semibold uppercase tracking-[0.12em] text-theme-heading">
+                <div className="mt-6 rounded-md border border-[#E4E5DA] bg-[#F7F4E9] p-5 sm:p-6">
+                  <h2 className="font-[family-name:var(--font-poppins)] text-sm font-semibold uppercase tracking-[0.12em] text-[#244B35]">
                     Story Highlights
                   </h2>
-                  <ul className="mt-4 space-y-3">
+                  <ul className="mt-3.5 space-y-2.5">
                     {article.highlights.map((item) => (
                       <li
                         key={item}
-                        className="flex items-start gap-2.5 text-sm text-theme-text"
+                        className="flex items-start gap-2.5 text-sm text-[#343A32]"
                       >
                         <CheckCircle2
-                          className="mt-0.5 h-4 w-4 shrink-0 text-accent-icon"
+                          className="mt-0.5 h-4 w-4 shrink-0 text-[#244B35]"
                           aria-hidden="true"
                         />
                         <span>{item}</span>
@@ -200,11 +193,11 @@ export default async function ArticleDetailPage({ params }: ArticlePageProps) {
                 </div>
 
                 {/* Date & Verification Transparency */}
-                <div className="flex items-start gap-3 rounded-md border border-theme-border bg-theme-soft/50 p-4 text-xs leading-relaxed text-theme-muted">
-                  <Info className="mt-0.5 h-4 w-4 shrink-0 text-accent-icon" aria-hidden="true" />
+                <div className="flex items-start gap-3 rounded-md border border-[#E4E5DA] bg-[#E6EBD9]/50 p-4 text-xs leading-relaxed text-[#737B70]">
+                  <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#244B35]" aria-hidden="true" />
                   <div className="space-y-1">
                     <p>
-                      <strong className="font-semibold text-theme-heading">
+                      <strong className="font-semibold text-[#244B35]">
                         Source Record Note:
                       </strong>{" "}
                       {article.dateVerificationNote}
@@ -213,10 +206,10 @@ export default async function ArticleDetailPage({ params }: ArticlePageProps) {
                   </div>
                 </div>
 
-                <div className="pt-4">
+                <div className="pt-2">
                   <Link
                     href="/blog/"
-                    className="group inline-flex items-center gap-1.5 font-[family-name:var(--font-poppins)] text-sm font-semibold text-theme-heading hover:text-link-accent hover:underline"
+                    className="group inline-flex items-center gap-1.5 font-[family-name:var(--font-poppins)] text-sm font-semibold text-[#244B35] hover:underline"
                   >
                     <ArrowLeft
                       className="h-4 w-4 transition-transform duration-200 group-hover:-translate-x-1"
@@ -230,18 +223,18 @@ export default async function ArticleDetailPage({ params }: ArticlePageProps) {
               {/* Related Programme Sidebar */}
               <aside className="lg:col-span-4">
                 {relatedProgramme && (
-                  <MotionReveal delay={0.1}>
-                    <div className="rounded-md border border-theme-border bg-theme-bg p-6 lg:sticky lg:top-28">
-                      <span className="font-[family-name:var(--font-poppins)] text-[11px] font-semibold uppercase tracking-[0.12em] text-link-accent">
+                  <MotionReveal delay={0.08}>
+                    <div className="rounded-md border border-[#E4E5DA] bg-[#F7F4E9] p-6 lg:sticky lg:top-24">
+                      <span className="font-[family-name:var(--font-poppins)] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#244B35]">
                         Related Programme
                       </span>
-                      <h2 className="mt-2 font-[family-name:var(--font-poppins)] text-lg font-semibold text-theme-heading">
+                      <h2 className="mt-1.5 font-[family-name:var(--font-poppins)] text-lg font-semibold text-[#244B35]">
                         {relatedProgramme.title}
                       </h2>
-                      <p className="mt-2.5 text-xs leading-relaxed text-theme-muted">
+                      <p className="mt-2 text-xs leading-relaxed text-[#737B70]">
                         {relatedProgramme.tagline}
                       </p>
-                      <div className="mt-5 flex flex-col gap-2.5">
+                      <div className="mt-4 flex flex-col gap-2.5">
                         <Link
                           href={`/category/${relatedProgramme.slug}/`}
                           className="btn-secondary-cta group inline-flex items-center justify-center gap-1.5 rounded-[4px] px-4 py-2.5 font-[family-name:var(--font-poppins)] text-xs font-semibold"
@@ -269,21 +262,21 @@ export default async function ArticleDetailPage({ params }: ArticlePageProps) {
       </article>
 
       {/* Related Stories */}
-      <section className="border-t border-theme-border bg-theme-soft py-14 md:py-20">
+      <section className="border-t border-[#E4E5DA] bg-[#E6EBD9] py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <MotionReveal>
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
               <div>
-                <span className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.14em] text-theme-heading">
+                <span className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.14em] text-[#244B35]">
                   KEEP READING
                 </span>
-                <h2 className="heading-section mt-1 text-theme-heading">
+                <h2 className="heading-section mt-1 text-[#244B35]">
                   Related Community Stories
                 </h2>
               </div>
               <Link
                 href="/blog/"
-                className="link-editorial group inline-flex items-center gap-1.5 self-start font-[family-name:var(--font-poppins)] text-sm font-semibold text-theme-heading hover:text-link-accent sm:self-auto"
+                className="link-editorial group inline-flex items-center gap-1.5 self-start font-[family-name:var(--font-poppins)] text-sm font-semibold text-[#244B35] sm:self-auto"
               >
                 View All Stories
                 <ArrowRight
@@ -294,7 +287,7 @@ export default async function ArticleDetailPage({ params }: ArticlePageProps) {
             </div>
           </MotionReveal>
 
-          <MotionStagger className="mt-9 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <MotionStagger className="mt-7 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {relatedStories.map((rel) => (
               <MotionItem key={rel.slug} className="h-full">
                 <ArticleCard article={rel} />

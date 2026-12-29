@@ -15,16 +15,16 @@ export function ArticleCard({ article, variant = "default" }: ArticleCardProps) 
   return (
     <article
       className={cn(
-        "card-interactive group flex h-full flex-col overflow-hidden rounded-md border border-theme-border bg-theme-surface hover:border-brand-primary/50",
+        "card-interactive group flex h-full flex-col overflow-hidden rounded-md border border-[#E4E5DA] bg-white hover:border-[#244B35]/50",
         isFeatured && "lg:grid lg:grid-cols-12"
       )}
     >
       <Link
         href={`/blog/${article.slug}/`}
         className={cn(
-          "relative block overflow-hidden bg-theme-soft",
+          "relative block overflow-hidden bg-[#E6EBD9]",
           isFeatured
-            ? "aspect-[16/10] lg:col-span-6 lg:aspect-auto lg:min-h-[340px]"
+            ? "aspect-[16/10] w-full lg:col-span-6 lg:aspect-auto lg:min-h-[300px]"
             : "aspect-[16/10] w-full"
         )}
       >
@@ -46,47 +46,47 @@ export function ArticleCard({ article, variant = "default" }: ArticleCardProps) 
 
       <div
         className={cn(
-          "flex flex-1 flex-col justify-between p-5 sm:p-6",
-          isFeatured && "lg:col-span-6 lg:p-8"
+          "flex flex-1 flex-col justify-between p-5",
+          isFeatured && "lg:col-span-6 lg:p-7"
         )}
       >
         <div>
-          <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs">
+          <div className="mb-2.5 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs">
             <Link
               href={`/category/${article.categorySlug}/`}
-              className="rounded-[3px] bg-theme-soft px-2.5 py-1 font-[family-name:var(--font-poppins)] font-semibold text-theme-heading transition-colors hover:bg-brand-primary hover:text-white"
+              className="rounded-[3px] bg-[#E6EBD9] px-2.5 py-1 font-[family-name:var(--font-poppins)] font-semibold text-[#244B35] transition-colors hover:bg-[#244B35] hover:text-white"
             >
               {article.categoryLabel}
             </Link>
-            <span className="inline-flex items-center gap-1.5 text-theme-muted">
-              <Calendar className="h-3.5 w-3.5 text-accent-icon" aria-hidden="true" />
+            <span className="inline-flex items-center gap-1.5 text-[#737B70]">
+              <Calendar className="h-3.5 w-3.5 text-[#244B35]" aria-hidden="true" />
               {article.eventDateLabel}
             </span>
           </div>
 
           <h3
             className={cn(
-              "font-[family-name:var(--font-poppins)] font-semibold leading-snug text-theme-heading",
+              "font-[family-name:var(--font-poppins)] font-semibold leading-snug text-[#244B35]",
               isFeatured ? "text-xl sm:text-2xl" : "text-lg"
             )}
           >
             <Link
               href={`/blog/${article.slug}/`}
-              className="transition-colors hover:text-link-accent"
+              className="transition-colors hover:text-[#1A3827]"
             >
               {article.title}
             </Link>
           </h3>
 
-          <p className="mt-2.5 text-sm leading-relaxed text-theme-muted">
+          <p className="mt-2 text-sm leading-relaxed text-[#737B70]">
             {article.excerpt}
           </p>
         </div>
 
-        <div className="mt-5 border-t border-theme-border pt-4">
+        <div className="mt-4 border-t border-[#E4E5DA] pt-3.5">
           <Link
             href={`/blog/${article.slug}/`}
-            className="inline-flex items-center gap-1.5 font-[family-name:var(--font-poppins)] text-sm font-semibold text-theme-heading transition-colors group-hover:text-link-accent"
+            className="inline-flex items-center gap-1.5 font-[family-name:var(--font-poppins)] text-sm font-semibold text-[#244B35] transition-colors group-hover:text-[#1A3827]"
           >
             Read Story
             <ArrowRight

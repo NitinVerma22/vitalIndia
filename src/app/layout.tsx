@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Open_Sans, Poppins } from "next/font/google";
 import { AppMotionProvider } from "@/components/common/MotionWrapper";
-import { ThemeProvider, THEME_STORAGE_KEY } from "@/components/common/ThemeProvider";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SITE_CONFIG } from "@/data/site";
@@ -44,18 +43,6 @@ export const metadata: Metadata = {
   },
 };
 
-const themeInitScript = `
-(function(){
-  try {
-    var saved = localStorage.getItem('${THEME_STORAGE_KEY}');
-    var theme = saved === 'classic' ? 'classic' : 'nature';
-    document.documentElement.setAttribute('data-theme', theme);
-  } catch (e) {
-    document.documentElement.setAttribute('data-theme', 'nature');
-  }
-})();
-`;
-
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -66,17 +53,12 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      data-theme="nature"
-      suppressHydrationWarning
       className={`${poppins.variable} ${openSans.variable}`}
     >
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
-      </head>
-      <body className="flex min-h-screen flex-col bg-theme-bg text-theme-text">
+      <body className="flex min-h-screen flex-col bg-[#F7F4E9] text-[#343A32]">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-[4px] focus:bg-brand-primary focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-[4px] focus:bg-[#244B35] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
         >
           Skip to main content
         </a>
@@ -86,15 +68,13 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
         />
 
-        <ThemeProvider>
-          <AppMotionProvider>
-            <SiteHeader />
-            <main id="main-content" className="flex-1">
-              {children}
-            </main>
-            <SiteFooter />
-          </AppMotionProvider>
-        </ThemeProvider>
+        <AppMotionProvider>
+          <SiteHeader />
+          <main id="main-content" className="flex-1">
+            {children}
+          </main>
+          <SiteFooter />
+        </AppMotionProvider>
       </body>
     </html>
   );

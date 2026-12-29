@@ -18,7 +18,6 @@ export function SectionHeading({
   className,
 }: SectionHeadingProps) {
   const isDark = tone === "dark";
-  const isApproach = tone === "approach";
   const isCentered = align === "center";
 
   return (
@@ -31,22 +30,18 @@ export function SectionHeading({
       {eyebrow && (
         <div
           className={cn(
-            "mb-3 flex items-center gap-2.5",
+            "mb-2.5 flex items-center gap-2.5",
             isCentered && "justify-center"
           )}
         >
           <span
-            className="inline-block h-[2px] w-7 bg-[var(--accent-rule)]"
+            className="inline-block h-[2px] w-7 bg-[#A8B99A]"
             aria-hidden="true"
           />
           <span
             className={cn(
               "font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.14em]",
-              isDark
-                ? "text-brand-secondary"
-                : isApproach
-                  ? "text-[var(--text-approach-heading)]"
-                  : "text-theme-heading"
+              isDark ? "text-[#A8B99A]" : "text-[#244B35]"
             )}
           >
             {eyebrow}
@@ -56,11 +51,7 @@ export function SectionHeading({
       <h2
         className={cn(
           "heading-section",
-          isDark
-            ? "text-white"
-            : isApproach
-              ? "text-[var(--text-approach-heading)]"
-              : "text-theme-heading"
+          isDark ? "text-white" : "text-[#244B35]"
         )}
       >
         {title}
@@ -68,12 +59,12 @@ export function SectionHeading({
       {description && (
         <p
           className={cn(
-            "mt-3.5 text-base leading-relaxed md:text-[1.0625rem]",
+            "mt-3 text-base leading-relaxed md:text-[1.05rem]",
             isDark
               ? "text-white/80"
-              : isApproach
-                ? "text-[var(--text-approach-body)]"
-                : "text-theme-muted"
+              : tone === "approach"
+                ? "text-[#343A32]"
+                : "text-[#737B70]"
           )}
         >
           {description}

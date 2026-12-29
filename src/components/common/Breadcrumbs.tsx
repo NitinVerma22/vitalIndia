@@ -15,10 +15,10 @@ export function Breadcrumbs({ items, variant = "light" }: BreadcrumbsProps) {
   const isDark = variant === "dark";
 
   return (
-    <nav aria-label="Breadcrumb" className="mb-5">
+    <nav aria-label="Breadcrumb" className="mb-4">
       <ol
         className={`flex flex-wrap items-center gap-1.5 text-sm ${
-          isDark ? "text-white/80" : "text-theme-muted"
+          isDark ? "text-white/80" : "text-[#737B70]"
         }`}
       >
         {items.map((item, idx) => {
@@ -28,7 +28,7 @@ export function Breadcrumbs({ items, variant = "light" }: BreadcrumbsProps) {
               {idx > 0 && (
                 <ChevronRight
                   className={`h-3.5 w-3.5 shrink-0 ${
-                    isDark ? "text-white/50" : "text-theme-muted"
+                    isDark ? "text-white/50" : "text-[#737B70]"
                   }`}
                   aria-hidden="true"
                 />
@@ -37,7 +37,7 @@ export function Breadcrumbs({ items, variant = "light" }: BreadcrumbsProps) {
                 <Link
                   href={item.href}
                   className={`transition-colors hover:underline ${
-                    isDark ? "hover:text-brand-secondary" : "hover:text-link-accent"
+                    isDark ? "hover:text-[#A8B99A]" : "hover:text-[#244B35]"
                   }`}
                 >
                   {item.label}
@@ -46,7 +46,7 @@ export function Breadcrumbs({ items, variant = "light" }: BreadcrumbsProps) {
                 <span
                   aria-current={isLast ? "page" : undefined}
                   className={`font-medium ${
-                    isDark ? "text-white" : "text-theme-heading"
+                    isDark ? "text-white" : "text-[#244B35]"
                   }`}
                 >
                   {item.label}

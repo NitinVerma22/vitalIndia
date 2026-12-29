@@ -11,6 +11,14 @@ interface MetadataParams {
   publishedTime?: string;
 }
 
+function toAbsoluteUrl(urlOrPath: string): string {
+  if (urlOrPath.startsWith("http://") || urlOrPath.startsWith("https://")) {
+    return urlOrPath;
+  }
+  const normalized = urlOrPath.startsWith("/") ? urlOrPath : `/${urlOrPath}`;
+  return `${SITE_CONFIG.domain}${normalized}`;
+}
+
 export function buildPageMetadata({
   title,
   description,
@@ -21,7 +29,7 @@ export function buildPageMetadata({
 }: MetadataParams): Metadata {
   const normalizedPath = path.startsWith("/") ? path : `/${path}`;
   const canonicalUrl = `${SITE_CONFIG.domain}${normalizedPath}`;
-  const ogImage = image || SITE_CONFIG.logo.url;
+  const ogImage = toAbsoluteUrl(image || SITE_CONFIG.logo.url);
 
   return {
     title,
@@ -59,7 +67,7 @@ export function buildOrganizationSchema() {
     "@type": "NGO",
     name: SITE_CONFIG.name,
     url: `${SITE_CONFIG.domain}/`,
-    logo: SITE_CONFIG.logo.url,
+    logo: toAbsoluteUrl(SITE_CONFIG.logo.url),
     description: SITE_CONFIG.footerDescription,
     slogan: SITE_CONFIG.tagline,
     knowsAbout: [
@@ -78,7 +86,7 @@ export function buildArticleSchema(article: Article) {
     "@type": "Article",
     headline: article.title,
     description: article.excerpt,
-    image: [article.image.url],
+    image: [toAbsoluteUrl(article.image.url)],
     datePublished: article.archiveDate,
     dateModified: article.archiveDate,
     articleSection: article.categoryLabel,
@@ -92,7 +100,7 @@ export function buildArticleSchema(article: Article) {
       name: SITE_CONFIG.name,
       logo: {
         "@type": "ImageObject",
-        url: SITE_CONFIG.logo.url,
+        url: toAbsoluteUrl(SITE_CONFIG.logo.url),
       },
     },
     mainEntityOfPage: {

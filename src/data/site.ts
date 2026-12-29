@@ -10,13 +10,13 @@ export const SITE_CONFIG = {
   footerDescription:
     "Vital India Trust works alongside underserved communities to expand access to education, healthcare, awareness, livelihoods, and disaster relief through local partnerships and community-led programmes.",
   logo: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/vitalIndia_logo_color_1.png",
+    url: "/images/vitalIndia_logo_color_1.png",
     width: 250,
     height: 73,
     alt: "Vital India Trust — Charity & Fund Raiser logo",
   },
   iconMark: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/437-cropped-vitalIndia_logo_white_icon-300x300.png",
+    url: "/images/437-cropped-vitalIndia_logo_white_icon-300x300.png",
     width: 300,
     height: 300,
     alt: "Vital India Trust emblem",
@@ -36,7 +36,7 @@ export const SITE_CONFIG = {
 
 export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
   republicDay: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/450-8.jpg",
+    url: "/images/450-8.jpg",
     width: 1280,
     height: 853,
     alt: "Students in white uniforms performing on stage during the 75th Republic Day programme at Neoriya Baank",
@@ -45,7 +45,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: true,
   },
   childrenEducation: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/153-education_3-1.jpg",
+    url: "/images/153-education_3-1.jpg",
     width: 560,
     height: 648,
     alt: "Group of children at a Vital India learning programme holding a World Students Day 2022 sign",
@@ -54,7 +54,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: true,
   },
   girlsEducationAwards: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/193-education_4-2.jpg",
+    url: "/images/193-education_4-2.jpg",
     width: 560,
     height: 523,
     alt: "Female students in school uniforms holding a trophy and wearing medals",
@@ -63,7 +63,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: true,
   },
   adultLiteracy: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/323-adult_literacy_programme_3-1.jpg",
+    url: "/images/323-adult_literacy_programme_3-1.jpg",
     width: 560,
     height: 648,
     alt: "Women seated in a circle with literacy primers while an instructor guides the adult literacy class",
@@ -72,7 +72,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: true,
   },
   womenLiteracyBanner: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/302-women_literacy.jpg",
+    url: "/images/302-women_literacy.jpg",
     width: 560,
     height: 648,
     alt: "Women standing behind an International Literacy Day banner at Neoriya Baank",
@@ -81,7 +81,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: true,
   },
   parentCounseling: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/476-parent_counseling.jpg",
+    url: "/images/476-parent_counseling.jpg",
     width: 1032,
     height: 550,
     alt: "Vital India community coordinator speaking with village parents outdoors about children's education",
@@ -90,7 +90,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: true,
   },
   guardianAwareness: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/146-guardian_awareness_programme_neoriya_baank_biswan.jpg",
+    url: "/images/146-guardian_awareness_programme_neoriya_baank_biswan.jpg",
     width: 1032,
     height: 581,
     alt: "Community members seated together during a Guardian Awareness Programme meeting at Neoriya Baank, Biswan",
@@ -99,7 +99,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: true,
   },
   centreInaugurationStage: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/145-guardian_awareness_programme_neoriya_baank_3.jpg",
+    url: "/images/145-guardian_awareness_programme_neoriya_baank_3.jpg",
     width: 1032,
     height: 581,
     alt: "Speaker at the podium during the Village Development Programme community centre inauguration ceremony",
@@ -108,7 +108,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: true,
   },
   teacherReview: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/174-teacher_review_2.jpg",
+    url: "/images/174-teacher_review_2.jpg",
     width: 1032,
     height: 581,
     alt: "Community centre educators wearing identification badges seated during a teacher review meeting",
@@ -117,7 +117,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: true,
   },
   layingFoundation: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/473-laying_foundation.jpg",
+    url: "/images/473-laying_foundation.jpg",
     width: 1032,
     height: 550,
     alt: "Community leaders and members placing foundation bricks for a new community centre",
@@ -126,7 +126,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: false,
   },
   vaccinationCamp: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/490-vaccination_1.jpg",
+    url: "/images/490-vaccination_1.jpg",
     width: 1032,
     height: 550,
     alt: "Health worker administering a vaccination to a young boy at a Vital India community centre health camp",
@@ -135,7 +135,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: true,
   },
   timelyAid: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/500-timely_aid.jpg",
+    url: "/images/500-timely_aid.jpg",
     width: 1032,
     height: 550,
     alt: "Elderly woman resting under a blanket after receiving essential relief supplies and medical support",
@@ -144,7 +144,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: false,
   },
   handPump: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/497-hand_pump_1.jpg",
+    url: "/images/497-hand_pump_1.jpg",
     width: 1032,
     height: 550,
     alt: "Village residents gathered around a newly installed water hand pump filling a bucket with clean water",
@@ -153,7 +153,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: true,
   },
   blanketDistribution: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/506-blanket_1.jpg",
+    url: "/images/506-blanket_1.jpg",
     width: 1032,
     height: 550,
     alt: "Volunteers distributing winter blankets from a table to community members outdoors",
@@ -162,7 +162,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: true,
   },
   foodDistribution: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/164-ramadan_food_distribution_1.jpg",
+    url: "/images/164-ramadan_food_distribution_1.jpg",
     width: 560,
     height: 648,
     alt: "Vital India team member handing food relief items to an elderly community recipient",
@@ -171,7 +171,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: true,
   },
   foodDistributionFamily: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/161-ramadan_ashra_food_distribution_3.jpg",
+    url: "/images/161-ramadan_ashra_food_distribution_3.jpg",
     width: 560,
     height: 648,
     alt: "Family standing with a sack of food relief supplies received during a community distribution drive",
@@ -180,7 +180,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: true,
   },
   disasterReliefHousing: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/126-construction_2.jpg",
+    url: "/images/126-construction_2.jpg",
     width: 560,
     height: 648,
     alt: "Family standing outside a corrugated-roof shelter documented under disaster relief housing initiatives",
@@ -189,7 +189,7 @@ export const VERIFIED_IMAGES: Record<string, ImageAsset> = {
     focusTop: true,
   },
   zooVisit: {
-    url: "https://vitalindia.co/wp-content/uploads/2026/07/509-zoo_1.jpg",
+    url: "/images/509-zoo_1.jpg",
     width: 500,
     height: 376,
     alt: "Group of 58 students and educators posing outside the Lucknow Zoo entrance during an educational trip",

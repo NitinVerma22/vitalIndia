@@ -38,22 +38,22 @@ export default function CausesPage() {
       />
 
       {/* Community-Development Approach Intro */}
-      <section className="border-b border-theme-border bg-theme-surface py-14 md:py-20">
+      <section className="border-b border-[#E4E5DA] bg-white py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <MotionReveal>
-            <div className="grid grid-cols-1 gap-8 rounded-md border border-theme-border bg-theme-bg p-6 sm:p-10 lg:grid-cols-12 lg:items-center">
+            <div className="grid grid-cols-1 gap-8 rounded-md border border-[#E4E5DA] bg-[#F7F4E9] p-6 sm:p-8 lg:grid-cols-12 lg:items-center">
               <div className="lg:col-span-7">
                 <SectionHeading
                   eyebrow="INTEGRATED COMMUNITY DEVELOPMENT"
                   title="Why Our Programmes Work Together"
                 />
-                <p className="mt-4 text-base leading-relaxed text-theme-text">
+                <p className="mt-3.5 text-base leading-relaxed text-[#343A32]">
                   In underserved villages, education, health, and household livelihoods are
                   deeply connected. A child cannot focus in class without clean water or
                   preventive healthcare, and families facing economic uncertainty often feel
                   forced to pull children out of school.
                 </p>
-                <p className="mt-3 text-sm leading-relaxed text-theme-muted">
+                <p className="mt-3 text-sm leading-relaxed text-[#737B70]">
                   Each of Vital India Trust’s six programme categories addresses a vital piece
                   of community dignity—rooted in local centres, trusted coordinators, and
                   direct community participation.
@@ -61,20 +61,20 @@ export default function CausesPage() {
               </div>
 
               <div className="lg:col-span-5">
-                <div className="space-y-3 rounded-md border border-theme-border bg-theme-surface p-5 sm:p-6">
-                  <div className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.12em] text-theme-heading">
+                <div className="space-y-3 rounded-md border border-[#E4E5DA] bg-white p-5">
+                  <div className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.12em] text-[#244B35]">
                     Direct Programme Navigation
                   </div>
-                  <ul className="divide-y divide-theme-border">
+                  <ul className="divide-y divide-[#E4E5DA]">
                     {PROGRAMMES.map((prog) => (
                       <li key={prog.slug}>
                         <Link
                           href={`/category/${prog.slug}/`}
-                          className="group flex items-center justify-between py-2.5 text-sm font-medium text-theme-heading transition-colors hover:text-link-accent"
+                          className="group flex items-center justify-between py-2.5 text-sm font-medium text-[#244B35] transition-colors hover:text-[#1A3827]"
                         >
                           <span>{prog.title}</span>
                           <ArrowRight
-                            className="h-4 w-4 text-theme-muted transition-transform duration-200 group-hover:translate-x-1.5 group-hover:text-link-accent"
+                            className="h-4 w-4 text-[#737B70] transition-transform duration-200 group-hover:translate-x-1.5 group-hover:text-[#244B35]"
                             aria-hidden="true"
                           />
                         </Link>
@@ -89,7 +89,7 @@ export default function CausesPage() {
       </section>
 
       {/* All 6 Programme Cards */}
-      <section className="border-b border-theme-border bg-theme-bg py-14 md:py-20">
+      <section className="border-b border-[#E4E5DA] bg-[#F7F4E9] py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <MotionReveal>
             <SectionHeading
@@ -99,7 +99,7 @@ export default function CausesPage() {
             />
           </MotionReveal>
 
-          <MotionStagger className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <MotionStagger className="mt-7 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {PROGRAMMES.map((programme) => (
               <MotionItem key={programme.slug} className="h-full">
                 <ProgrammeCard programme={programme} />
@@ -110,7 +110,7 @@ export default function CausesPage() {
       </section>
 
       {/* Recent Field Stories */}
-      <section className="bg-theme-soft py-14 md:py-20">
+      <section className="bg-[#E6EBD9] py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <MotionReveal>
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
@@ -121,7 +121,7 @@ export default function CausesPage() {
               />
               <Link
                 href="/blog/"
-                className="link-editorial group inline-flex shrink-0 items-center gap-1.5 self-start font-[family-name:var(--font-poppins)] text-sm font-semibold text-theme-heading hover:text-link-accent sm:self-auto"
+                className="link-editorial group inline-flex shrink-0 items-center gap-1.5 self-start font-[family-name:var(--font-poppins)] text-sm font-semibold text-[#244B35] hover:text-[#1A3827] sm:self-auto"
               >
                 View All Stories
                 <ArrowRight
@@ -132,7 +132,7 @@ export default function CausesPage() {
             </div>
           </MotionReveal>
 
-          <MotionStagger className="mt-9 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <MotionStagger className="mt-7 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {featuredStories.map((article) => (
               <MotionItem key={article.slug} className="h-full">
                 <ArticleCard article={article} />

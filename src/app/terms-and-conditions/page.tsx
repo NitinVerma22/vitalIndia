@@ -24,25 +24,25 @@ export default function TermsPage() {
         tone="primary"
       />
 
-      <section className="bg-theme-surface py-14 md:py-20">
-        <div className="container-editorial max-w-3xl space-y-8 text-base leading-relaxed text-theme-text">
+      <section className="bg-white py-10 sm:py-12 md:py-14">
+        <div className="container-editorial max-w-3xl space-y-6 text-base leading-relaxed text-[#343A32]">
           <div>
-            <h2 className="font-[family-name:var(--font-poppins)] text-xl font-semibold text-theme-heading">
+            <h2 className="font-[family-name:var(--font-poppins)] text-xl font-semibold text-[#244B35]">
               1. Acceptance of Terms
             </h2>
-            <p className="mt-2.5 text-sm leading-relaxed text-theme-muted">
+            <p className="mt-2 text-sm leading-relaxed text-[#737B70]">
               By accessing or using this website (
-              <span className="text-theme-heading">https://vitalindia.co/</span>),
+              <span className="text-[#244B35]">https://vitalindia.co/</span>),
               you agree to use it for lawful, informational, and non-commercial engagement
               with Vital India Trust’s community work.
             </p>
           </div>
 
           <div>
-            <h2 className="font-[family-name:var(--font-poppins)] text-xl font-semibold text-theme-heading">
+            <h2 className="font-[family-name:var(--font-poppins)] text-xl font-semibold text-[#244B35]">
               2. Informational Accuracy & Source Scope
             </h2>
-            <p className="mt-2.5 text-sm leading-relaxed text-theme-muted">
+            <p className="mt-2 text-sm leading-relaxed text-[#737B70]">
               Programme descriptions, historical milestones (such as COVID-19 emergency
               meal distribution figures), and field stories reflect verified organizational
               source records. Where event dates, team designations, or contact details
@@ -51,10 +51,10 @@ export default function TermsPage() {
           </div>
 
           <div>
-            <h2 className="font-[family-name:var(--font-poppins)] text-xl font-semibold text-theme-heading">
+            <h2 className="font-[family-name:var(--font-poppins)] text-xl font-semibold text-[#244B35]">
               3. Donations, Receipts & Refund Policy Notice
             </h2>
-            <p className="mt-2.5 text-sm leading-relaxed text-theme-muted">
+            <p className="mt-2 text-sm leading-relaxed text-[#737B70]">
               Online donation payment processing is currently pending integration. Formal
               donation terms, refund procedures, verified bank credentials, and any
               applicable tax-exemption disclosures will be published prior to enabling
@@ -63,10 +63,10 @@ export default function TermsPage() {
           </div>
 
           <div>
-            <h2 className="font-[family-name:var(--font-poppins)] text-xl font-semibold text-theme-heading">
+            <h2 className="font-[family-name:var(--font-poppins)] text-xl font-semibold text-[#244B35]">
               4. Intellectual Property & Photography
             </h2>
-            <p className="mt-2.5 text-sm leading-relaxed text-theme-muted">
+            <p className="mt-2 text-sm leading-relaxed text-[#737B70]">
               Logos, written materials, and documentary photographs displayed on this site
               belong to Vital India Trust or are shared with programme partners. They may
               not be reproduced, modified, or redistributed for commercial use without prior
@@ -75,13 +75,13 @@ export default function TermsPage() {
           </div>
 
           <div>
-            <h2 className="font-[family-name:var(--font-poppins)] text-xl font-semibold text-theme-heading">
+            <h2 className="font-[family-name:var(--font-poppins)] text-xl font-semibold text-[#244B35]">
               5. Questions Regarding These Terms
             </h2>
-            <p className="mt-2.5 text-sm leading-relaxed text-theme-muted">
+            <p className="mt-2 text-sm leading-relaxed text-[#737B70]">
               Registered office jurisdiction details are awaiting official confirmation. For
               questions regarding these terms, please connect with us via the{" "}
-              <Link href="/contact/" className="font-semibold text-link-accent hover:underline">
+              <Link href="/contact/" className="font-semibold text-[#244B35] hover:underline">
                 Contact page
               </Link>
               .

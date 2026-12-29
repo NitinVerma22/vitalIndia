@@ -29,14 +29,14 @@ export default function BlogPage() {
         tone="primary"
       />
 
-      <section className="bg-theme-surface py-14 md:py-20">
+      <section className="bg-white py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <BlogArchiveClient articles={ARTICLES} />
 
-          <div className="mt-12 flex items-start gap-3 rounded-md border border-theme-border bg-theme-bg p-4 text-xs leading-relaxed text-theme-muted">
-            <Info className="mt-0.5 h-4 w-4 shrink-0 text-accent-icon" aria-hidden="true" />
+          <div className="mt-10 flex items-start gap-3 rounded-md border border-[#E4E5DA] bg-[#F7F4E9] p-4 text-xs leading-relaxed text-[#737B70]">
+            <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#244B35]" aria-hidden="true" />
             <p>
-              <strong className="font-semibold text-theme-heading">Date Verification Note:</strong>{" "}
+              <strong className="font-semibold text-[#244B35]">Date Verification Note:</strong>{" "}
               Original website archive records assign February 29, 2024 as a shared archive
               date across multiple field posts. Where the exact event date is confirmed inside
               a story (such as the 11 February 2024 Lucknow Zoo excursion), it is displayed

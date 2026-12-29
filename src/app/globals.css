@@ -1,13 +1,18 @@
 @import "tailwindcss";
 
 /* ==========================================================================
-   VITAL INDIA TRUST — DUAL THEME DESIGN SYSTEM
-   Default: Nature-Inspired (Warm Cream, Deep Forest Green, Sage Green)
-   Alternate: Classic Heritage (White, Deep Navy, Warm Orange, Hover Blue)
+   VITAL INDIA TRUST — NATURE-INSPIRED FOREST & CREAM THEME
+   Primary Background: #F7F4E9 (Warm Cream)
+   Primary Brand:      #244B35 (Deep Forest Green)
+   Secondary Brand:    #A8B99A (Sage Green)
+   Soft Section Bg:    #E6EBD9 (Pale Green)
+   White Surface:      #FFFFFF
+   Main Typography:    #343A32
+   Muted Typography:   #737B70
+   Borders:            #E4E5DA
    ========================================================================== */
 
-:root,
-[data-theme="nature"] {
+:root {
   --bg-primary: #F7F4E9;
   --bg-soft: #E6EBD9;
   --bg-surface: #FFFFFF;
@@ -55,7 +60,7 @@
   --bg-donate-cta: #244B35;
   --bg-donate-card: #244B35;
   --text-donate-heading: #FFFFFF;
-  --text-donate-body: rgba(255, 255, 255, 0.86);
+  --text-donate-body: rgba(255, 255, 255, 0.88);
   --donate-eyebrow: #A8B99A;
   --donate-border: rgba(168, 185, 154, 0.35);
   --donate-btn-bg: #F7F4E9;
@@ -71,72 +76,6 @@
   --text-footer-muted: #C9D4BF;
   --border-footer: rgba(168, 185, 154, 0.25);
   --footer-hover: #A8B99A;
-}
-
-[data-theme="classic"] {
-  --bg-primary: #FFFFFF;
-  --bg-soft: #F7F8F5;
-  --bg-surface: #FFFFFF;
-  --bg-header: #FFFFFF;
-  --bg-hero: #FFFFFF;
-  --bg-intro: #F7F8F5;
-  --bg-causes: #FFFFFF;
-  --bg-approach: #16324F;
-  --bg-impact: #F7F8F5;
-  --bg-stories: #FFFFFF;
-  --bg-gallery: #F7F8F5;
-
-  --brand-primary: #16324F;
-  --brand-secondary: #F9A032;
-  --brand-hover: #086ABD;
-  --link-accent: #086ABD;
-
-  --text-main: #252525;
-  --text-heading: #16324F;
-  --text-muted: #707070;
-  --border-subtle: #E9E9E9;
-
-  --accent-rule: #F9A032;
-  --accent-icon: #F9A032;
-  --badge-bg: #F9A032;
-  --badge-text: #16324F;
-  --pill-bg: #F9A032;
-  --pill-text: #16324F;
-
-  --cta-bg: #F9A032;
-  --cta-text: #16324F;
-  --cta-hover-bg: #086ABD;
-  --cta-hover-text: #FFFFFF;
-
-  --btn-secondary-bg: #FFFFFF;
-  --btn-secondary-border: #16324F;
-  --btn-secondary-text: #16324F;
-
-  --text-approach-heading: #FFFFFF;
-  --text-approach-body: rgba(255, 255, 255, 0.82);
-  --text-approach-num: #F9A032;
-  --border-approach: rgba(255, 255, 255, 0.16);
-  --card-approach-bg: rgba(255, 255, 255, 0.05);
-
-  --bg-donate-cta: #FFFFFF;
-  --bg-donate-card: #F7F8F5;
-  --text-donate-heading: #16324F;
-  --text-donate-body: #707070;
-  --donate-eyebrow: #16324F;
-  --donate-border: #E9E9E9;
-  --donate-btn-bg: #F9A032;
-  --donate-btn-text: #16324F;
-  --donate-btn-hover-bg: #086ABD;
-  --donate-btn-hover-text: #FFFFFF;
-  --donate-btn-alt-border: #16324F;
-  --donate-btn-alt-text: #16324F;
-
-  --bg-footer: #16324F;
-  --text-footer-heading: #F9A032;
-  --text-footer-body: rgba(255, 255, 255, 0.82);
-  --text-footer-muted: rgba(255, 255, 255, 0.72);
-  --border-footer: rgba(255, 255, 255, 0.15);
-  --footer-hover: #F9A032;
 }
 
 @theme inline {
@@ -196,41 +135,40 @@
   }
 
   body {
-    background-color: var(--bg-primary);
-    color: var(--text-main);
+    background-color: #F7F4E9;
+    color: #343A32;
     font-family: var(--font-open-sans), ui-sans-serif, system-ui, sans-serif;
-    line-height: 1.7;
+    line-height: 1.68;
     overflow-x: clip;
-    transition: background-color 0.25s ease, color 0.25s ease;
   }
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
-    color: var(--text-heading);
+    color: #244B35;
   }
 
   :focus-visible {
-    outline: 2px solid var(--brand-primary);
+    outline: 2px solid #244B35;
     outline-offset: 3px;
   }
 }
 
 .heading-hero {
-  font-size: clamp(1.95rem, 1.35rem + 2.4vw, 3.25rem);
-  line-height: 1.13;
+  font-size: clamp(1.85rem, 1.3rem + 2.2vw, 3.1rem);
+  line-height: 1.14;
   letter-spacing: -0.02em;
   font-weight: 700;
 }
 
 .heading-page {
-  font-size: clamp(1.85rem, 1.3rem + 2vw, 2.85rem);
-  line-height: 1.16;
+  font-size: clamp(1.75rem, 1.25rem + 1.8vw, 2.65rem);
+  line-height: 1.18;
   letter-spacing: -0.02em;
   font-weight: 700;
 }
 
 .heading-section {
-  font-size: clamp(1.5rem, 1.18rem + 1.35vw, 2.25rem);
+  font-size: clamp(1.45rem, 1.15rem + 1.2vw, 2.15rem);
   line-height: 1.22;
   letter-spacing: -0.015em;
   font-weight: 600;
@@ -241,19 +179,19 @@
   max-width: 1240px;
   margin-left: auto;
   margin-right: auto;
-  padding-left: clamp(1.25rem, 4vw, 2.5rem);
-  padding-right: clamp(1.25rem, 4vw, 2.5rem);
+  padding-left: clamp(1rem, 3.5vw, 2.25rem);
+  padding-right: clamp(1rem, 3.5vw, 2.25rem);
 }
 
 .btn-primary-cta {
-  background-color: var(--cta-bg);
-  color: var(--cta-text);
+  background-color: #244B35;
+  color: #FFFFFF;
   transition: background-color 0.22s ease, color 0.22s ease, transform 0.2s ease, box-shadow 0.22s ease;
 }
 
 .btn-primary-cta:hover {
-  background-color: var(--cta-hover-bg);
-  color: var(--cta-hover-text);
+  background-color: #1A3827;
+  color: #FFFFFF;
   transform: translateY(-1px);
   box-shadow: 0 8px 20px -10px rgba(36, 75, 53, 0.45);
 }
@@ -263,21 +201,15 @@
 }
 
 .btn-secondary-cta {
-  background-color: var(--btn-secondary-bg);
-  border: 1px solid var(--btn-secondary-border);
-  color: var(--btn-secondary-text);
+  background-color: #FFFFFF;
+  border: 1px solid #244B35;
+  color: #244B35;
   transition: background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease, transform 0.2s ease;
 }
 
-[data-theme="nature"] .btn-secondary-cta:hover {
+.btn-secondary-cta:hover {
   background-color: #E6EBD9;
   color: #244B35;
-  transform: translateY(-1px);
-}
-
-[data-theme="classic"] .btn-secondary-cta:hover {
-  background-color: #16324F;
-  color: #FFFFFF;
   transform: translateY(-1px);
 }
 
@@ -286,16 +218,16 @@
 }
 
 .btn-donate-section {
-  background-color: var(--donate-btn-bg);
-  color: var(--donate-btn-text);
+  background-color: #F7F4E9;
+  color: #244B35;
   transition: background-color 0.22s ease, color 0.22s ease, transform 0.2s ease, box-shadow 0.22s ease;
 }
 
 .btn-donate-section:hover {
-  background-color: var(--donate-btn-hover-bg);
-  color: var(--donate-btn-hover-text);
+  background-color: #A8B99A;
+  color: #244B35;
   transform: translateY(-1px);
-  box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.28);
+  box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.25);
 }
 
 .btn-donate-section:active {
@@ -303,19 +235,13 @@
 }
 
 .btn-donate-section-alt {
-  border: 1px solid var(--donate-btn-alt-border);
-  color: var(--donate-btn-alt-text);
+  border: 1px solid rgba(247, 244, 233, 0.45);
+  color: #FFFFFF;
   transition: background-color 0.22s ease, color 0.22s ease, transform 0.2s ease;
 }
 
-[data-theme="nature"] .btn-donate-section-alt:hover {
+.btn-donate-section-alt:hover {
   background-color: rgba(247, 244, 233, 0.14);
-  color: #FFFFFF;
-  transform: translateY(-1px);
-}
-
-[data-theme="classic"] .btn-donate-section-alt:hover {
-  background-color: #16324F;
   color: #FFFFFF;
   transform: translateY(-1px);
 }
@@ -329,7 +255,7 @@
 @media (hover: hover) {
   .card-interactive:hover {
     transform: translateY(-4px);
-    box-shadow: 0 16px 32px -18px rgba(36, 75, 53, 0.24);
+    box-shadow: 0 16px 32px -18px rgba(36, 75, 53, 0.22);
   }
 }
 

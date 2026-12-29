@@ -7,7 +7,6 @@ import { usePathname } from "next/navigation";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ChevronDown, Menu, X, ArrowRight } from "lucide-react";
 import { ScrollProgressBar } from "@/components/common/MotionWrapper";
-import { ThemeToggle } from "@/components/common/ThemeToggle";
 import { PRIMARY_NAVIGATION } from "@/data/navigation";
 import { SITE_CONFIG } from "@/data/site";
 import { cn } from "@/lib/utils";
@@ -62,11 +61,11 @@ export function SiteHeader() {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-theme-border bg-theme-header/95 backdrop-blur-sm transition-colors">
-      <div className="container-editorial flex h-[68px] items-center justify-between gap-2 sm:h-[74px] sm:gap-4 md:h-[82px]">
+    <header className="sticky top-0 z-50 w-full border-b border-[#E4E5DA] bg-[#F7F4E9]">
+      <div className="container-editorial flex h-16 items-center justify-between gap-3 sm:h-[74px] lg:h-[80px]">
         <Link
           href="/"
-          className="flex shrink-0 items-center gap-2 focus-visible:rounded-sm"
+          className="flex min-w-0 shrink-0 items-center focus-visible:rounded-sm"
           aria-label="Vital India Trust — Home"
         >
           <Image
@@ -75,14 +74,14 @@ export function SiteHeader() {
             width={SITE_CONFIG.logo.width}
             height={SITE_CONFIG.logo.height}
             priority
-            className="h-8 w-auto object-contain sm:h-10 xl:h-11"
+            className="h-8 w-auto max-w-[132px] object-contain sm:h-10 sm:max-w-[165px] lg:h-11 lg:max-w-none"
           />
         </Link>
 
-        {/* Desktop Navigation — carefully tuned at 1024px+ so zero wrapping occurs */}
+        {/* Desktop Navigation */}
         <nav
           aria-label="Primary Navigation"
-          className="hidden items-center gap-3.5 lg:flex xl:gap-6"
+          className="hidden items-center gap-5 lg:flex xl:gap-7"
         >
           {PRIMARY_NAVIGATION.map((item) => {
             if (item.children) {
@@ -100,10 +99,10 @@ export function SiteHeader() {
                     <Link
                       href={item.href}
                       className={cn(
-                        "whitespace-nowrap font-[family-name:var(--font-poppins)] text-[13.5px] font-medium transition-colors hover:text-link-accent xl:text-[14.5px]",
+                        "whitespace-nowrap font-[family-name:var(--font-poppins)] text-[14px] font-medium transition-colors hover:text-[#1A3827] xl:text-[14.5px]",
                         causesActive
-                          ? "font-semibold text-brand-primary"
-                          : "text-theme-heading"
+                          ? "font-semibold text-[#244B35]"
+                          : "text-[#244B35]"
                       )}
                     >
                       {item.label}
@@ -118,7 +117,7 @@ export function SiteHeader() {
                           prev === pathname ? null : pathname
                         )
                       }
-                      className="rounded p-1 text-theme-heading transition-colors hover:bg-theme-soft hover:text-link-accent"
+                      className="rounded p-1 text-[#244B35] transition-colors hover:bg-[#E6EBD9]"
                     >
                       <ChevronDown
                         className={cn(
@@ -139,16 +138,16 @@ export function SiteHeader() {
                         transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
                         role="region"
                         aria-label="Causes programmes submenu"
-                        className="absolute left-1/2 top-full z-50 mt-3 w-[560px] -translate-x-1/2 rounded-md border border-theme-border bg-theme-surface p-4 shadow-lg"
+                        className="absolute left-1/2 top-full z-50 mt-3 w-[560px] -translate-x-1/2 rounded-md border border-[#E4E5DA] bg-white p-4 shadow-lg"
                       >
-                        <div className="mb-3 flex items-center justify-between border-b border-theme-border pb-2.5">
-                          <span className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.12em] text-theme-muted">
+                        <div className="mb-3 flex items-center justify-between border-b border-[#E4E5DA] pb-2.5">
+                          <span className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.12em] text-[#737B70]">
                             Our Programmes
                           </span>
                           <Link
                             href="/causes/"
                             onClick={() => setDesktopCausesPath(null)}
-                            className="group inline-flex items-center gap-1 text-xs font-semibold text-link-accent hover:underline"
+                            className="group inline-flex items-center gap-1 text-xs font-semibold text-[#244B35] hover:underline"
                           >
                             View All Causes
                             <ArrowRight
@@ -164,14 +163,14 @@ export function SiteHeader() {
                               href={child.href}
                               onClick={() => setDesktopCausesPath(null)}
                               className={cn(
-                                "group rounded p-2.5 transition-all duration-150 hover:translate-x-0.5 hover:bg-theme-soft",
-                                pathname === child.href && "bg-theme-soft"
+                                "group rounded p-2.5 transition-all duration-150 hover:translate-x-0.5 hover:bg-[#E6EBD9]/70",
+                                pathname === child.href && "bg-[#E6EBD9]/70"
                               )}
                             >
-                              <div className="font-[family-name:var(--font-poppins)] text-[13.5px] font-semibold text-theme-heading transition-colors group-hover:text-link-accent">
+                              <div className="font-[family-name:var(--font-poppins)] text-[13.5px] font-semibold text-[#244B35]">
                                 {child.label}
                               </div>
-                              <p className="mt-0.5 text-xs leading-snug text-theme-muted">
+                              <p className="mt-0.5 text-xs leading-snug text-[#737B70]">
                                 {child.description}
                               </p>
                             </Link>
@@ -189,10 +188,10 @@ export function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "relative whitespace-nowrap py-1 font-[family-name:var(--font-poppins)] text-[13.5px] font-medium transition-colors hover:text-link-accent xl:text-[14.5px]",
+                  "relative whitespace-nowrap py-1 font-[family-name:var(--font-poppins)] text-[14px] font-medium text-[#244B35] transition-colors hover:text-[#1A3827] xl:text-[14.5px]",
                   isActive(item.href)
-                    ? "font-semibold text-brand-primary after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:bg-brand-secondary"
-                    : "text-theme-heading after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-brand-secondary after:transition-transform after:duration-200 hover:after:scale-x-100"
+                    ? "font-semibold after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:bg-[#A8B99A]"
+                    : "after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:scale-x-0 after:bg-[#A8B99A] after:transition-transform after:duration-200 hover:after:scale-x-100"
                 )}
               >
                 {item.label}
@@ -201,29 +200,25 @@ export function SiteHeader() {
           })}
         </nav>
 
-        {/* Right Actions: Theme Switcher + Donate CTA */}
-        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2.5">
-          <ThemeToggle className="hidden lg:inline-flex" />
-
+        {/* Right Actions — clean spacing on mobile & desktop */}
+        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
           <Link
             href="/donate/"
-            className="btn-primary-cta hidden whitespace-nowrap rounded-[4px] px-4 py-2.5 font-[family-name:var(--font-poppins)] text-sm font-semibold lg:inline-flex xl:px-5"
+            className="btn-primary-cta hidden whitespace-nowrap rounded-[4px] px-5 py-2.5 font-[family-name:var(--font-poppins)] text-sm font-semibold lg:inline-flex"
           >
             Donate Now
           </Link>
 
-          <ThemeToggle compact className="h-9 w-9 sm:h-10 sm:w-10 lg:hidden" />
-
           <Link
             href="/donate/"
-            className="btn-primary-cta whitespace-nowrap rounded-[4px] px-2.5 py-2 font-[family-name:var(--font-poppins)] text-xs font-semibold sm:px-3.5 sm:text-sm lg:hidden"
+            className="btn-primary-cta whitespace-nowrap rounded-[4px] px-3 py-2 font-[family-name:var(--font-poppins)] text-xs font-semibold sm:px-4 sm:text-sm lg:hidden"
           >
             Donate
           </Link>
 
           <button
             type="button"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-[4px] border border-theme-border bg-theme-surface text-theme-heading transition-colors hover:bg-theme-soft sm:h-10 sm:w-10 lg:hidden"
+            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[4px] border border-[#E4E5DA] bg-white text-[#244B35] transition-colors hover:bg-[#E6EBD9] lg:hidden"
             aria-expanded={mobileOpen}
             aria-controls="mobile-nav-drawer"
             aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
@@ -240,40 +235,33 @@ export function SiteHeader() {
         </div>
       </div>
 
-      {/* Animated Mobile Navigation Drawer */}
+      {/* Mobile Navigation Drawer — overlays cleanly below sticky header without squishing layout */}
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
             id="mobile-nav-drawer"
-            initial={prefersReduced ? false : { opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
-            exit={prefersReduced ? undefined : { opacity: 0, height: 0 }}
-            transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden border-t border-theme-border bg-theme-surface lg:hidden"
+            initial={prefersReduced ? false : { opacity: 0, y: -6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={prefersReduced ? undefined : { opacity: 0, y: -6 }}
+            transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
+            className="absolute left-0 right-0 top-full z-50 border-b border-[#E4E5DA] bg-white shadow-lg lg:hidden"
           >
             <nav
               aria-label="Mobile Navigation"
-              className="container-editorial flex max-h-[calc(100vh-72px)] flex-col gap-1 overflow-y-auto py-5"
+              className="container-editorial flex max-h-[calc(100dvh-64px)] flex-col gap-1 overflow-y-auto py-4"
             >
-              <div className="mb-3 flex items-center justify-between border-b border-theme-border pb-3">
-                <span className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.1em] text-theme-muted">
-                  Theme Style
-                </span>
-                <ThemeToggle />
-              </div>
-
               {PRIMARY_NAVIGATION.map((item) => {
                 if (item.children) {
                   return (
                     <div
                       key={item.label}
-                      className="border-b border-theme-border/70 py-1.5"
+                      className="border-b border-[#E4E5DA]/80 py-1"
                     >
                       <div className="flex items-center justify-between">
                         <Link
                           href={item.href}
                           onClick={() => setMobileOpenPath(null)}
-                          className="py-2 font-[family-name:var(--font-poppins)] text-base font-medium text-theme-heading"
+                          className="py-2 font-[family-name:var(--font-poppins)] text-base font-medium text-[#244B35]"
                         >
                           {item.label}
                         </Link>
@@ -282,7 +270,7 @@ export function SiteHeader() {
                           aria-expanded={mobileCausesOpen}
                           aria-label="Expand Causes submenu"
                           onClick={() => setMobileCausesOpen((prev) => !prev)}
-                          className="flex h-10 w-10 items-center justify-center rounded text-theme-heading hover:bg-theme-soft"
+                          className="flex h-10 w-10 items-center justify-center rounded text-[#244B35] hover:bg-[#E6EBD9]"
                         >
                           <ChevronDown
                             className={cn(
@@ -300,14 +288,14 @@ export function SiteHeader() {
                             animate={{ opacity: 1, height: "auto" }}
                             exit={prefersReduced ? undefined : { opacity: 0, height: 0 }}
                             transition={{ duration: 0.2 }}
-                            className="mb-2 ml-3 flex flex-col gap-1 overflow-hidden border-l-2 border-brand-secondary pl-3.5"
+                            className="mb-2 ml-3 flex flex-col gap-1 overflow-hidden border-l-2 border-[#A8B99A] pl-3.5"
                           >
                             {item.children.map((child) => (
                               <Link
                                 key={child.href}
                                 href={child.href}
                                 onClick={() => setMobileOpenPath(null)}
-                                className="py-2 text-sm font-medium text-theme-text hover:text-link-accent"
+                                className="py-2 text-sm font-medium text-[#343A32] hover:text-[#244B35]"
                               >
                                 {child.label}
                               </Link>
@@ -325,10 +313,10 @@ export function SiteHeader() {
                     href={item.href}
                     onClick={() => setMobileOpenPath(null)}
                     className={cn(
-                      "border-b border-theme-border/70 py-3 font-[family-name:var(--font-poppins)] text-base font-medium transition-colors",
+                      "border-b border-[#E4E5DA]/80 py-2.5 font-[family-name:var(--font-poppins)] text-base font-medium transition-colors",
                       isActive(item.href)
-                        ? "font-semibold text-brand-primary"
-                        : "text-theme-text"
+                        ? "font-semibold text-[#244B35]"
+                        : "text-[#343A32]"
                     )}
                   >
                     {item.label}
@@ -336,11 +324,11 @@ export function SiteHeader() {
                 );
               })}
 
-              <div className="pt-4">
+              <div className="pt-3">
                 <Link
                   href="/donate/"
                   onClick={() => setMobileOpenPath(null)}
-                  className="btn-primary-cta flex w-full items-center justify-center gap-2 rounded-[4px] px-5 py-3.5 font-[family-name:var(--font-poppins)] text-sm font-semibold"
+                  className="btn-primary-cta flex w-full items-center justify-center gap-2 rounded-[4px] px-5 py-3 font-[family-name:var(--font-poppins)] text-sm font-semibold"
                 >
                   Donate Now
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />

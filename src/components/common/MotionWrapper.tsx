@@ -140,7 +140,7 @@ export function ScrollProgressBar() {
     <motion.div
       aria-hidden="true"
       style={{ scaleX, transformOrigin: "0% 50%" }}
-      className="pointer-events-none absolute bottom-0 left-0 right-0 h-[2px] bg-brand-secondary"
+      className="pointer-events-none absolute bottom-0 left-0 right-0 h-[2px] bg-[#244B35]"
     />
   );
 }

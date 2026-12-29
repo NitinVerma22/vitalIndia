@@ -21,45 +21,40 @@ export function PageHero({
 }: PageHeroProps) {
   const bgClass =
     tone === "soft"
-      ? "bg-theme-soft"
+      ? "bg-[#E6EBD9]"
       : tone === "surface"
-        ? "bg-theme-surface"
-        : "bg-theme-bg";
+        ? "bg-white"
+        : "bg-[#F7F4E9]";
 
   return (
-    <section className={`border-b border-theme-border ${bgClass} py-12 md:py-16`}>
+    <section className={`border-b border-[#E4E5DA] ${bgClass} py-8 sm:py-10 md:py-12`}>
       <div className="container-editorial">
         <Breadcrumbs items={breadcrumbs} />
         <div
           className={
             image
-              ? "grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12"
+              ? "grid grid-cols-1 items-center gap-7 lg:grid-cols-12 lg:gap-10"
               : "max-w-3xl"
           }
         >
           <div className={image ? "lg:col-span-7" : undefined}>
-            <div className="mb-3 flex items-center gap-2.5">
-              <span className="inline-block h-[2px] w-7 bg-accent-rule" aria-hidden="true" />
-              <span className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.14em] text-theme-heading">
+            <div className="mb-2.5 flex items-center gap-2.5">
+              <span className="inline-block h-[2px] w-7 bg-[#A8B99A]" aria-hidden="true" />
+              <span className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.14em] text-[#244B35]">
                 {eyebrow}
               </span>
             </div>
-            <h1 className="heading-page text-theme-heading">{title}</h1>
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-theme-text md:text-[1.0625rem]">
+            <h1 className="heading-page text-[#244B35]">{title}</h1>
+            <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#343A32] md:text-[1.05rem]">
               {description}
             </p>
           </div>
 
           {image && (
             <div className="lg:col-span-5">
-              <figure className="overflow-hidden rounded-md border border-theme-border bg-theme-surface">
-                <div
-                  className={
-                    image.orientation === "portrait"
-                      ? "relative aspect-[4/5] w-full"
-                      : "relative aspect-[16/10] w-full"
-                  }
-                >
+              <figure className="overflow-hidden rounded-md border border-[#E4E5DA] bg-white">
+                {/* Uniform 16:10 hero frame across every page for consistent height */}
+                <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#E6EBD9]">
                   <Image
                     src={image.url}
                     alt={image.alt}
@@ -72,7 +67,7 @@ export function PageHero({
                   />
                 </div>
                 {image.caption && (
-                  <figcaption className="border-t border-theme-border bg-theme-surface px-4 py-2.5 text-xs text-theme-muted">
+                  <figcaption className="border-t border-[#E4E5DA] bg-white px-4 py-2.5 text-xs text-[#737B70]">
                     {image.caption}
                   </figcaption>
                 )}

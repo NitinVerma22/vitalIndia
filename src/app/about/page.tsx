@@ -57,22 +57,22 @@ export default function AboutPage() {
       />
 
       {/* Organization Introduction & Mission */}
-      <section className="border-b border-theme-border bg-theme-surface py-16 md:py-20">
+      <section className="border-b border-[#E4E5DA] bg-white py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
-          <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
+          <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-10">
             <MotionReveal className="lg:col-span-7">
               <SectionHeading
                 eyebrow="OUR IDENTITY"
                 title="We Listen. We Advise. We Work Together."
               />
-              <p className="mt-5 text-base leading-relaxed text-theme-text">
+              <p className="mt-4 text-base leading-relaxed text-[#343A32]">
                 Vital India is a compassionate, family-driven mission to uplift underserved
                 communities. With a commitment rooted across generations, we work to expand
                 access to education, healthcare and economic opportunities. Through community
                 centres, health initiatives and skill-development support, we aim to help
                 people build stronger, more resilient futures.
               </p>
-              <p className="mt-4 text-base leading-relaxed text-theme-muted">
+              <p className="mt-3 text-base leading-relaxed text-[#737B70]">
                 We listen to local needs, work with community members and partners, and
                 support initiatives that respond to practical challenges. We believe lasting
                 progress is built through trust, participation and consistent effort.
@@ -80,17 +80,17 @@ export default function AboutPage() {
             </MotionReveal>
 
             <MotionReveal delay={0.08} className="lg:col-span-5">
-              <div className="card-interactive rounded-md border border-theme-border border-l-4 border-l-brand-primary bg-theme-bg p-6 sm:p-7">
-                <span className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.14em] text-theme-heading">
+              <div className="card-interactive rounded-md border border-[#E4E5DA] border-l-4 border-l-[#244B35] bg-[#F7F4E9] p-6">
+                <span className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.14em] text-[#244B35]">
                   Our Mission
                 </span>
-                <p className="mt-3 font-[family-name:var(--font-poppins)] text-lg font-semibold leading-snug text-theme-heading">
+                <p className="mt-2.5 font-[family-name:var(--font-poppins)] text-lg font-semibold leading-snug text-[#244B35]">
                   {SITE_CONFIG.missionStatement}
                 </p>
-                <div className="mt-5 border-t border-theme-border pt-4">
+                <div className="mt-4 border-t border-[#E4E5DA] pt-3.5">
                   <Link
                     href="/arif/"
-                    className="group inline-flex items-center gap-1.5 font-[family-name:var(--font-poppins)] text-sm font-semibold text-link-accent hover:underline"
+                    className="group inline-flex items-center gap-1.5 font-[family-name:var(--font-poppins)] text-sm font-semibold text-[#244B35] hover:underline"
                   >
                     Read About Our Family Mission
                     <ArrowRight
@@ -106,7 +106,7 @@ export default function AboutPage() {
       </section>
 
       {/* Our Approach */}
-      <section className="border-b border-theme-border bg-theme-approach py-16 md:py-20">
+      <section className="border-b border-[#E4E5DA] bg-[#E6EBD9] py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <MotionReveal>
             <SectionHeading
@@ -117,17 +117,17 @@ export default function AboutPage() {
             />
           </MotionReveal>
 
-          <MotionStagger className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+          <MotionStagger className="mt-7 grid grid-cols-1 gap-5 md:grid-cols-3">
             {APPROACH_PILLARS.map((pillar) => (
               <MotionItem key={pillar.number} className="h-full">
-                <div className="card-interactive h-full rounded-md border border-[var(--border-approach)] bg-[var(--card-approach-bg)] p-6">
-                  <div className="font-[family-name:var(--font-poppins)] text-2xl font-bold text-[var(--text-approach-num)]">
+                <div className="card-interactive h-full rounded-md border border-[#C4D0B8] bg-white p-6">
+                  <div className="font-[family-name:var(--font-poppins)] text-2xl font-bold text-[#244B35]">
                     {pillar.number}
                   </div>
-                  <h3 className="mt-3 font-[family-name:var(--font-poppins)] text-lg font-semibold text-[var(--text-approach-heading)]">
+                  <h3 className="mt-2.5 font-[family-name:var(--font-poppins)] text-lg font-semibold text-[#244B35]">
                     {pillar.title}
                   </h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[var(--text-approach-body)]">
+                  <p className="mt-2 text-sm leading-relaxed text-[#343A32]">
                     {pillar.description}
                   </p>
                 </div>
@@ -138,9 +138,9 @@ export default function AboutPage() {
       </section>
 
       {/* Milestones */}
-      <section className="border-b border-theme-border bg-theme-bg py-16 md:py-20">
+      <section className="border-b border-[#E4E5DA] bg-[#F7F4E9] py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
             <MotionReveal className="lg:col-span-5">
               <SectionHeading
                 eyebrow="OUR MILESTONES"
@@ -148,7 +148,7 @@ export default function AboutPage() {
                 description="Milestones recorded in Vital India Trust’s organizational documentation across village development, education, health, and pandemic relief."
               />
 
-              <figure className="card-interactive group mt-8 overflow-hidden rounded-md border border-theme-border bg-theme-surface">
+              <figure className="card-interactive group mt-6 overflow-hidden rounded-md border border-[#E4E5DA] bg-white">
                 <div className="relative aspect-[16/10] w-full overflow-hidden">
                   <Image
                     src={VERIFIED_IMAGES.centreInaugurationStage.url}
@@ -158,19 +158,19 @@ export default function AboutPage() {
                     className="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   />
                 </div>
-                <figcaption className="border-t border-theme-border px-4 py-3 text-xs text-theme-muted">
+                <figcaption className="border-t border-[#E4E5DA] px-4 py-2.5 text-xs text-[#737B70]">
                   {VERIFIED_IMAGES.centreInaugurationStage.caption}
                 </figcaption>
               </figure>
             </MotionReveal>
 
             <MotionReveal delay={0.08} className="lg:col-span-7">
-              <div className="rounded-md border border-theme-border bg-theme-surface p-6 sm:p-8">
-                <ul className="space-y-4">
+              <div className="rounded-md border border-[#E4E5DA] bg-white p-6">
+                <ul className="space-y-3.5">
                   {SOURCE_MILESTONES.map((item) => (
-                    <li key={item} className="flex items-start gap-3 text-sm leading-relaxed text-theme-text">
+                    <li key={item} className="flex items-start gap-3 text-sm leading-relaxed text-[#343A32]">
                       <CheckCircle2
-                        className="mt-0.5 h-4 w-4 shrink-0 text-accent-icon"
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#244B35]"
                         aria-hidden="true"
                       />
                       <span>{item}</span>
@@ -178,8 +178,8 @@ export default function AboutPage() {
                   ))}
                 </ul>
 
-                <div className="mt-6 flex items-start gap-3 rounded-md border border-theme-border bg-theme-soft/55 p-4 text-xs leading-relaxed text-theme-muted">
-                  <Info className="mt-0.5 h-4 w-4 shrink-0 text-accent-icon" aria-hidden="true" />
+                <div className="mt-5 flex items-start gap-3 rounded-md border border-[#E4E5DA] bg-[#E6EBD9]/55 p-4 text-xs leading-relaxed text-[#737B70]">
+                  <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#244B35]" aria-hidden="true" />
                   <p>
                     Source milestones are presented with clear historical context (such as the
                     two-month COVID-19 meal distribution drive) rather than as current annual
@@ -193,7 +193,7 @@ export default function AboutPage() {
       </section>
 
       {/* Our Programmes */}
-      <section className="border-b border-theme-border bg-theme-surface py-16 md:py-20">
+      <section className="border-b border-[#E4E5DA] bg-white py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <MotionReveal>
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
@@ -204,7 +204,7 @@ export default function AboutPage() {
               />
               <Link
                 href="/causes/"
-                className="link-editorial group inline-flex shrink-0 items-center gap-1.5 self-start font-[family-name:var(--font-poppins)] text-sm font-semibold text-theme-heading transition-colors hover:text-link-accent sm:self-auto"
+                className="link-editorial group inline-flex shrink-0 items-center gap-1.5 self-start font-[family-name:var(--font-poppins)] text-sm font-semibold text-[#244B35] transition-colors hover:text-[#1A3827] sm:self-auto"
               >
                 Causes Overview
                 <ArrowRight
@@ -215,7 +215,7 @@ export default function AboutPage() {
             </div>
           </MotionReveal>
 
-          <MotionStagger className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <MotionStagger className="mt-7 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {PROGRAMMES.map((programme) => (
               <MotionItem key={programme.slug} className="h-full">
                 <ProgrammeCard programme={programme} />
@@ -226,7 +226,7 @@ export default function AboutPage() {
       </section>
 
       {/* Leadership & Community Team */}
-      <section className="border-b border-theme-border bg-theme-soft py-16 md:py-20">
+      <section className="border-b border-[#E4E5DA] bg-[#E6EBD9] py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <MotionReveal>
             <SectionHeading
@@ -236,7 +236,7 @@ export default function AboutPage() {
             />
           </MotionReveal>
 
-          <MotionStagger className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <MotionStagger className="mt-7 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {leadershipTeam.map((member) => (
               <MotionItem key={member.id} className="h-full">
                 <TeamCard member={member} />
@@ -244,7 +244,7 @@ export default function AboutPage() {
             ))}
           </MotionStagger>
 
-          <div className="mt-16 border-t border-theme-border pt-14">
+          <div className="mt-12 border-t border-[#C4D0B8] pt-10">
             <MotionReveal>
               <SectionHeading
                 eyebrow="ON THE GROUND"
@@ -253,7 +253,7 @@ export default function AboutPage() {
               />
             </MotionReveal>
 
-            <MotionStagger className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <MotionStagger className="mt-7 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {communityTeam.map((member) => (
                 <MotionItem key={member.id} className="h-full">
                   <TeamCard member={member} />
@@ -265,7 +265,7 @@ export default function AboutPage() {
       </section>
 
       {/* Photo Gallery */}
-      <section className="bg-theme-surface py-16 md:py-20">
+      <section className="bg-white py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <MotionReveal>
             <SectionHeading
@@ -275,7 +275,7 @@ export default function AboutPage() {
             />
           </MotionReveal>
 
-          <div className="mt-9">
+          <div className="mt-7">
             <ImageGallery items={GALLERY_ITEMS} enableFilter />
           </div>
         </div>

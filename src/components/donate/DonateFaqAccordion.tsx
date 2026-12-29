@@ -38,7 +38,7 @@ export function DonateFaqAccordion() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <div className="divide-y divide-theme-border rounded-md border border-theme-border bg-theme-surface">
+    <div className="divide-y divide-[#E4E5DA] rounded-md border border-[#E4E5DA] bg-white">
       {DONATION_FAQS.map((item, idx) => {
         const isOpen = openIndex === idx;
         return (
@@ -47,14 +47,14 @@ export function DonateFaqAccordion() {
               type="button"
               aria-expanded={isOpen}
               onClick={() => setOpenIndex(isOpen ? null : idx)}
-              className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left transition-colors hover:bg-theme-soft/50 sm:px-6 sm:py-5"
+              className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left transition-colors hover:bg-[#E6EBD9]/50 sm:px-6"
             >
-              <span className="font-[family-name:var(--font-poppins)] text-sm font-semibold text-theme-heading sm:text-base">
+              <span className="font-[family-name:var(--font-poppins)] text-sm font-semibold text-[#244B35] sm:text-base">
                 {item.question}
               </span>
               <ChevronDown
                 className={cn(
-                  "h-4 w-4 shrink-0 text-theme-heading transition-transform duration-200",
+                  "h-4 w-4 shrink-0 text-[#244B35] transition-transform duration-200",
                   isOpen && "rotate-180"
                 )}
                 aria-hidden="true"
@@ -67,9 +67,9 @@ export function DonateFaqAccordion() {
                   animate={{ opacity: 1, height: "auto" }}
                   exit={prefersReduced ? undefined : { opacity: 0, height: 0 }}
                   transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
-                  className="overflow-hidden border-t border-theme-border/60 bg-theme-bg/50"
+                  className="overflow-hidden border-t border-[#E4E5DA]/60 bg-[#F7F4E9]/50"
                 >
-                  <div className="px-5 py-4 text-sm leading-relaxed text-theme-muted sm:px-6">
+                  <div className="px-5 py-4 text-sm leading-relaxed text-[#737B70] sm:px-6">
                     {item.answer}
                   </div>
                 </motion.div>

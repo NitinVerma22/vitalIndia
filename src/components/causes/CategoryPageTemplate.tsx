@@ -36,27 +36,27 @@ export function CategoryPageTemplate({ programme }: CategoryPageTemplateProps) {
       />
 
       {/* How the Work Happens + Focus Areas */}
-      <section className="bg-theme-surface py-14 md:py-20">
+      <section className="bg-white py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-10">
             <MotionReveal className="lg:col-span-5">
               <SectionHeading
                 eyebrow="PROGRAMME APPROACH"
                 title="How This Work Happens"
               />
-              <p className="mt-4 text-base leading-relaxed text-theme-text">
+              <p className="mt-3.5 text-base leading-relaxed text-[#343A32]">
                 {programme.howWorkHappens}
               </p>
 
-              <div className="mt-8 rounded-md border border-theme-border bg-theme-bg p-6">
-                <h3 className="font-[family-name:var(--font-poppins)] text-sm font-semibold uppercase tracking-[0.1em] text-theme-heading">
+              <div className="mt-6 rounded-md border border-[#E4E5DA] bg-[#F7F4E9] p-5">
+                <h3 className="font-[family-name:var(--font-poppins)] text-sm font-semibold uppercase tracking-[0.1em] text-[#244B35]">
                   Key Documented Activities
                 </h3>
-                <ul className="mt-4 space-y-3">
+                <ul className="mt-3.5 space-y-2.5">
                   {programme.activities.map((activity) => (
-                    <li key={activity} className="flex items-start gap-2.5 text-sm text-theme-text">
+                    <li key={activity} className="flex items-start gap-2.5 text-sm text-[#343A32]">
                       <CheckCircle2
-                        className="mt-0.5 h-4 w-4 shrink-0 text-accent-icon"
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#244B35]"
                         aria-hidden="true"
                       />
                       <span>{activity}</span>
@@ -66,9 +66,9 @@ export function CategoryPageTemplate({ programme }: CategoryPageTemplateProps) {
               </div>
 
               {programme.verificationNote && (
-                <div className="mt-5 flex items-start gap-3 rounded-md border border-brand-secondary/60 bg-theme-soft/55 p-4 text-xs leading-relaxed text-theme-text">
+                <div className="mt-4 flex items-start gap-3 rounded-md border border-[#A8B99A]/60 bg-[#E6EBD9]/60 p-4 text-xs leading-relaxed text-[#343A32]">
                   <AlertCircle
-                    className="mt-0.5 h-4 w-4 shrink-0 text-accent-icon"
+                    className="mt-0.5 h-4 w-4 shrink-0 text-[#244B35]"
                     aria-hidden="true"
                   />
                   <p>{programme.verificationNote}</p>
@@ -83,17 +83,17 @@ export function CategoryPageTemplate({ programme }: CategoryPageTemplateProps) {
                   title={`Core Priorities in ${programme.shortTitle}`}
                 />
               </MotionReveal>
-              <MotionStagger className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2">
+              <MotionStagger className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {programme.focusAreas.map((area, index) => (
                   <MotionItem key={area.title} className="h-full">
-                    <div className="card-interactive h-full rounded-md border border-theme-border bg-theme-bg p-6 hover:border-brand-primary/45">
-                      <div className="font-[family-name:var(--font-poppins)] text-xs font-bold tracking-[0.12em] text-accent-icon">
+                    <div className="card-interactive h-full rounded-md border border-[#E4E5DA] bg-[#F7F4E9] p-5 hover:border-[#244B35]/45">
+                      <div className="font-[family-name:var(--font-poppins)] text-xs font-bold tracking-[0.12em] text-[#244B35]">
                         0{index + 1}
                       </div>
-                      <h3 className="mt-2 font-[family-name:var(--font-poppins)] text-lg font-semibold text-theme-heading">
+                      <h3 className="mt-1.5 font-[family-name:var(--font-poppins)] text-lg font-semibold text-[#244B35]">
                         {area.title}
                       </h3>
-                      <p className="mt-2 text-sm leading-relaxed text-theme-muted">
+                      <p className="mt-1.5 text-sm leading-relaxed text-[#737B70]">
                         {area.description}
                       </p>
                     </div>
@@ -106,7 +106,7 @@ export function CategoryPageTemplate({ programme }: CategoryPageTemplateProps) {
       </section>
 
       {/* Featured Stories in this Category */}
-      <section className="border-y border-theme-border bg-theme-soft py-14 md:py-20">
+      <section className="border-y border-[#E4E5DA] bg-[#E6EBD9] py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <SectionHeading
@@ -116,7 +116,7 @@ export function CategoryPageTemplate({ programme }: CategoryPageTemplateProps) {
             />
             <Link
               href="/blog/"
-              className="group inline-flex items-center gap-1.5 font-[family-name:var(--font-poppins)] text-sm font-semibold text-theme-heading transition-colors hover:text-link-accent"
+              className="group inline-flex items-center gap-1.5 font-[family-name:var(--font-poppins)] text-sm font-semibold text-[#244B35] transition-colors hover:text-[#1A3827]"
             >
               View All Stories
               <ArrowRight
@@ -127,7 +127,7 @@ export function CategoryPageTemplate({ programme }: CategoryPageTemplateProps) {
           </div>
 
           {stories.length > 0 ? (
-            <MotionStagger className="mt-9 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <MotionStagger className="mt-7 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
               {stories.map((story) => (
                 <MotionItem key={story.slug} className="h-full">
                   <ArticleCard article={story} />
@@ -136,11 +136,11 @@ export function CategoryPageTemplate({ programme }: CategoryPageTemplateProps) {
             </MotionStagger>
           ) : (
             <MotionReveal>
-              <div className="mt-8 rounded-md border border-theme-border bg-theme-surface p-6 sm:p-8">
-                <h3 className="font-[family-name:var(--font-poppins)] text-lg font-semibold text-theme-heading">
+              <div className="mt-6 rounded-md border border-[#E4E5DA] bg-white p-6 sm:p-8">
+                <h3 className="font-[family-name:var(--font-poppins)] text-lg font-semibold text-[#244B35]">
                   Verified Livelihood Case Studies Pending Publication
                 </h3>
-                <p className="mt-2 max-w-2xl text-sm leading-relaxed text-theme-muted">
+                <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#737B70]">
                   While Vital India Trust documents supporting micro-business evaluation and
                   economic upliftment initiatives, individual beneficiary profiles and field
                   outcomes for this category will be published once participant consent and
@@ -149,7 +149,7 @@ export function CategoryPageTemplate({ programme }: CategoryPageTemplateProps) {
                 </p>
                 <Link
                   href="/blog/"
-                  className="group mt-4 inline-flex items-center gap-1.5 font-[family-name:var(--font-poppins)] text-sm font-semibold text-link-accent hover:underline"
+                  className="group mt-4 inline-flex items-center gap-1.5 font-[family-name:var(--font-poppins)] text-sm font-semibold text-[#244B35] hover:underline"
                 >
                   Explore Community Stories
                   <ArrowRight
@@ -163,8 +163,8 @@ export function CategoryPageTemplate({ programme }: CategoryPageTemplateProps) {
         </div>
       </section>
 
-      {/* Authentic Photo Strip */}
-      <section className="bg-theme-bg py-14 md:py-20">
+      {/* Authentic Photo Strip — uniform 4:3 containers across every card */}
+      <section className="bg-[#F7F4E9] py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <MotionReveal>
             <SectionHeading
@@ -174,16 +174,11 @@ export function CategoryPageTemplate({ programme }: CategoryPageTemplateProps) {
             />
           </MotionReveal>
 
-          <MotionStagger className="mt-9 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <MotionStagger className="mt-7 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {programme.galleryImages.map((img) => (
-              <MotionItem key={img.url}>
-                <figure className="card-interactive group overflow-hidden rounded-md border border-theme-border bg-theme-surface hover:border-brand-primary/45">
-                  <div
-                    className={cn(
-                      "relative w-full overflow-hidden bg-theme-soft",
-                      img.orientation === "portrait" ? "aspect-[4/5]" : "aspect-[16/10]"
-                    )}
-                  >
+              <MotionItem key={img.url} className="h-full">
+                <figure className="card-interactive group flex h-full flex-col overflow-hidden rounded-md border border-[#E4E5DA] bg-white hover:border-[#244B35]/45">
+                  <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#E6EBD9]">
                     <Image
                       src={img.url}
                       alt={img.alt}
@@ -196,7 +191,7 @@ export function CategoryPageTemplate({ programme }: CategoryPageTemplateProps) {
                     />
                   </div>
                   {img.caption && (
-                    <figcaption className="border-t border-theme-border bg-theme-surface px-4 py-3 text-xs leading-relaxed text-theme-muted">
+                    <figcaption className="flex-1 border-t border-[#E4E5DA] bg-white px-4 py-3 text-xs leading-relaxed text-[#737B70]">
                       {img.caption}
                     </figcaption>
                   )}
@@ -208,7 +203,7 @@ export function CategoryPageTemplate({ programme }: CategoryPageTemplateProps) {
       </section>
 
       {/* Related Programmes */}
-      <section className="border-t border-theme-border bg-theme-surface py-14 md:py-20">
+      <section className="border-t border-[#E4E5DA] bg-white py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <MotionReveal>
             <SectionHeading
@@ -217,7 +212,7 @@ export function CategoryPageTemplate({ programme }: CategoryPageTemplateProps) {
               description="Explore how Vital India Trust links education, healthcare, awareness, and relief work across villages."
             />
           </MotionReveal>
-          <MotionStagger className="mt-9 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <MotionStagger className="mt-7 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {relatedProgrammes.map((rel) => (
               <MotionItem key={rel.slug} className="h-full">
                 <ProgrammeCard programme={rel} />

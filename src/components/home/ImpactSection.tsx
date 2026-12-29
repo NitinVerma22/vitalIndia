@@ -5,51 +5,49 @@ import { VERIFIED_MILESTONES } from "@/data/site";
 
 export function ImpactSection() {
   return (
-    <section className="border-b border-theme-border bg-theme-impact py-16 md:py-24">
+    <section className="border-b border-[#E4E5DA] bg-white py-10 sm:py-12 md:py-14">
       <div className="container-editorial">
         <MotionReveal>
-          <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+          <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
             <SectionHeading
               eyebrow="DOCUMENTED REACH & MILESTONES"
               title="Grounded in Community Records"
               description="Impact figures reported in Vital India Trust source records—distinguishing historical emergency pandemic relief from ongoing village programmes."
             />
-            <p className="max-w-sm text-xs leading-relaxed text-theme-muted">
+            <p className="max-w-sm text-xs leading-relaxed text-[#737B70]">
               Consistent with our commitment to factual accuracy, each milestone below reflects
               documented source records rather than projected estimates.
             </p>
           </div>
         </MotionReveal>
 
-        <MotionStagger className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <MotionStagger className="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {VERIFIED_MILESTONES.map((milestone) => (
             <MotionItem key={milestone.id} className="h-full">
-              <div className="card-interactive flex h-full flex-col justify-between rounded-md border border-theme-border bg-theme-bg p-6 hover:border-brand-primary/45">
+              <div className="card-interactive flex h-full flex-col justify-between rounded-md border border-[#E4E5DA] bg-[#F7F4E9] p-5 hover:border-[#244B35]/45">
                 <div>
-                  <div className="flex items-center justify-between gap-2">
-                    <span
-                      className={`inline-block rounded-[3px] px-2.5 py-0.5 font-[family-name:var(--font-poppins)] text-[10px] font-semibold uppercase tracking-[0.1em] ${
-                        milestone.isHistorical
-                          ? "bg-brand-primary text-white"
-                          : "bg-theme-soft text-theme-heading"
-                      }`}
-                    >
-                      {milestone.isHistorical ? "Historical Relief" : "Programme Milestone"}
-                    </span>
-                  </div>
+                  <span
+                    className={`inline-block rounded-[3px] px-2.5 py-0.5 font-[family-name:var(--font-poppins)] text-[10px] font-semibold uppercase tracking-[0.1em] ${
+                      milestone.isHistorical
+                        ? "bg-[#244B35] text-white"
+                        : "bg-[#E6EBD9] text-[#244B35]"
+                    }`}
+                  >
+                    {milestone.isHistorical ? "Historical Relief" : "Programme Milestone"}
+                  </span>
 
-                  <div className="mt-4 font-[family-name:var(--font-poppins)] text-3xl font-bold tracking-tight text-theme-heading md:text-4xl">
+                  <div className="mt-3 font-[family-name:var(--font-poppins)] text-3xl font-bold tracking-tight text-[#244B35]">
                     {milestone.value}
                   </div>
-                  <div className="mt-1 font-[family-name:var(--font-poppins)] text-base font-semibold text-theme-text">
+                  <div className="mt-1 font-[family-name:var(--font-poppins)] text-base font-semibold text-[#343A32]">
                     {milestone.label}
                   </div>
-                  <div className="mt-1 text-xs font-medium text-link-accent">
+                  <div className="mt-0.5 text-xs font-medium text-[#244B35]">
                     {milestone.scope}
                   </div>
                 </div>
 
-                <p className="mt-4 border-t border-theme-border pt-3.5 text-xs leading-relaxed text-theme-muted">
+                <p className="mt-3.5 border-t border-[#E4E5DA] pt-3 text-xs leading-relaxed text-[#737B70]">
                   {milestone.description}
                 </p>
               </div>
@@ -57,11 +55,11 @@ export function ImpactSection() {
           ))}
         </MotionStagger>
 
-        <MotionReveal delay={0.1}>
-          <div className="mt-7 flex items-start gap-3 rounded-md border border-theme-border bg-theme-soft/55 px-4 py-3.5 text-xs leading-relaxed text-theme-muted">
-            <Info className="mt-0.5 h-4 w-4 shrink-0 text-accent-icon" aria-hidden="true" />
+        <MotionReveal delay={0.08}>
+          <div className="mt-6 flex items-start gap-3 rounded-md border border-[#E4E5DA] bg-[#E6EBD9]/60 px-4 py-3 text-xs leading-relaxed text-[#737B70]">
+            <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#244B35]" aria-hidden="true" />
             <p>
-              <strong className="font-semibold text-theme-heading">Transparency Note:</strong>{" "}
+              <strong className="font-semibold text-[#244B35]">Transparency Note:</strong>{" "}
               The ~2.17 million meals figure documents emergency pandemic relief delivered over two
               months during COVID-19 and is presented as historical impact rather than an annual
               recurring metric. Dates, definitions, and current-year scope remain subject to periodic

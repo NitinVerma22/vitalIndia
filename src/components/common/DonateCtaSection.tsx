@@ -14,25 +14,23 @@ export function DonateCtaSection({
   description = "Your support can help strengthen community-led initiatives across education, healthcare, awareness, livelihoods, and disaster relief.",
 }: DonateCtaSectionProps) {
   return (
-    <section className="border-t border-theme-border bg-[var(--bg-donate-cta)] py-14 transition-colors md:py-20">
+    <section className="border-t border-[#E4E5DA] bg-[#244B35] py-10 md:py-12">
       <div className="container-editorial">
         <MotionReveal>
-          <div className="rounded-md border border-[var(--donate-border)] bg-[var(--bg-donate-card)] px-5 py-9 sm:px-10 md:px-14 md:py-14">
-            <div className="flex flex-col items-start justify-between gap-7 lg:flex-row lg:items-center lg:gap-8">
+          <div className="rounded-md border border-[#A8B99A]/35 bg-[#244B35] px-5 py-7 sm:px-9 md:px-12 md:py-10">
+            <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center lg:gap-8">
               <div className="max-w-2xl">
-                <div className="mb-2.5 flex items-center gap-2.5">
+                <div className="mb-2 flex items-center gap-2.5">
                   <span
-                    className="inline-block h-[2px] w-6 bg-accent-rule"
+                    className="inline-block h-[2px] w-6 bg-[#A8B99A]"
                     aria-hidden="true"
                   />
-                  <span className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.14em] text-[var(--donate-eyebrow)]">
+                  <span className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.14em] text-[#A8B99A]">
                     {eyebrow}
                   </span>
                 </div>
-                <h2 className="heading-section text-[var(--text-donate-heading)]">
-                  {heading}
-                </h2>
-                <p className="mt-3 text-base leading-relaxed text-[var(--text-donate-body)]">
+                <h2 className="heading-section text-white">{heading}</h2>
+                <p className="mt-2.5 text-base leading-relaxed text-white/85">
                   {description}
                 </p>
               </div>

@@ -74,32 +74,32 @@ export default function FamilyMissionPage() {
       />
 
       {/* Core Narrative */}
-      <section className="border-b border-theme-border bg-theme-surface py-16 md:py-20">
+      <section className="border-b border-[#E4E5DA] bg-white py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-10">
             <MotionReveal className="lg:col-span-7">
               <SectionHeading
                 eyebrow="PURPOSE & PEOPLE"
                 title="Turning Commitment Into Practical Action"
               />
-              <p className="mt-5 text-base leading-relaxed text-theme-text md:text-[1.0625rem]">
+              <p className="mt-4 text-base leading-relaxed text-[#343A32] md:text-[1.05rem]">
                 Vital India’s work is shaped by a family-led commitment to social
                 development and community participation. The mission brings together people
                 who believe that access to education, healthcare and economic opportunity
                 can strengthen families and communities. Through local initiatives and
                 partnerships, the team works to turn this commitment into practical action.
               </p>
-              <p className="mt-4 text-base leading-relaxed text-theme-muted">
+              <p className="mt-3 text-base leading-relaxed text-[#737B70]">
                 From community learning centres in Neoriya Baank and Bisainda–Biswan to
                 door-to-door parent counselling and health camps, this mission comes to
                 life through sustained collaboration between family leadership, experienced
                 advisors, and dedicated educators working inside local villages.
               </p>
 
-              <div className="mt-7 flex items-start gap-3 rounded-md border border-theme-border bg-theme-bg p-4 text-xs leading-relaxed text-theme-muted">
-                <Info className="mt-0.5 h-4 w-4 shrink-0 text-accent-icon" aria-hidden="true" />
+              <div className="mt-6 flex items-start gap-3 rounded-md border border-[#E4E5DA] bg-[#F7F4E9] p-4 text-xs leading-relaxed text-[#737B70]">
+                <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#244B35]" aria-hidden="true" />
                 <p>
-                  <strong className="font-semibold text-theme-heading">
+                  <strong className="font-semibold text-[#244B35]">
                     Editorial Integrity Notice:
                   </strong>{" "}
                   Approved founder biographies, family chronology, and personal histories will
@@ -111,7 +111,7 @@ export default function FamilyMissionPage() {
 
             <MotionReveal delay={0.08} className="lg:col-span-5">
               <div className="space-y-4">
-                <figure className="card-interactive group overflow-hidden rounded-md border border-theme-border bg-theme-bg">
+                <figure className="card-interactive group overflow-hidden rounded-md border border-[#E4E5DA] bg-[#F7F4E9]">
                   <div className="relative aspect-[16/10] w-full overflow-hidden">
                     <Image
                       src={VERIFIED_IMAGES.teacherReview.url}
@@ -121,7 +121,7 @@ export default function FamilyMissionPage() {
                       className="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                     />
                   </div>
-                  <figcaption className="border-t border-theme-border bg-theme-surface px-4 py-3 text-xs text-theme-muted">
+                  <figcaption className="border-t border-[#E4E5DA] bg-white px-4 py-2.5 text-xs text-[#737B70]">
                     Educators and coordinators translating shared mission principles into
                     daily community centre support.
                   </figcaption>
@@ -130,10 +130,10 @@ export default function FamilyMissionPage() {
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                   <Link
                     href="/about/"
-                    className="card-interactive group flex items-center justify-between rounded-md border border-theme-border bg-theme-bg p-4 text-sm font-semibold text-theme-heading transition-colors hover:border-brand-primary hover:bg-theme-soft"
+                    className="card-interactive group flex items-center justify-between rounded-md border border-[#E4E5DA] bg-[#F7F4E9] p-4 text-sm font-semibold text-[#244B35] transition-colors hover:border-[#244B35] hover:bg-[#E6EBD9]"
                   >
                     <span className="inline-flex items-center gap-2">
-                      <Users className="h-4 w-4 text-accent-icon" aria-hidden="true" />
+                      <Users className="h-4 w-4 text-[#244B35]" aria-hidden="true" />
                       Meet the Team
                     </span>
                     <ArrowRight
@@ -143,10 +143,10 @@ export default function FamilyMissionPage() {
                   </Link>
                   <Link
                     href="/causes/"
-                    className="card-interactive group flex items-center justify-between rounded-md border border-theme-border bg-theme-bg p-4 text-sm font-semibold text-theme-heading transition-colors hover:border-brand-primary hover:bg-theme-soft"
+                    className="card-interactive group flex items-center justify-between rounded-md border border-[#E4E5DA] bg-[#F7F4E9] p-4 text-sm font-semibold text-[#244B35] transition-colors hover:border-[#244B35] hover:bg-[#E6EBD9]"
                   >
                     <span className="inline-flex items-center gap-2">
-                      <HeartHandshake className="h-4 w-4 text-accent-icon" aria-hidden="true" />
+                      <HeartHandshake className="h-4 w-4 text-[#244B35]" aria-hidden="true" />
                       View Causes
                     </span>
                     <ArrowRight
@@ -162,7 +162,7 @@ export default function FamilyMissionPage() {
       </section>
 
       {/* Guiding Values */}
-      <section className="border-b border-theme-border bg-theme-soft py-16 md:py-20">
+      <section className="border-b border-[#E4E5DA] bg-[#E6EBD9] py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
           <MotionReveal>
             <SectionHeading
@@ -172,17 +172,17 @@ export default function FamilyMissionPage() {
             />
           </MotionReveal>
 
-          <MotionStagger className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+          <MotionStagger className="mt-7 grid grid-cols-1 gap-5 md:grid-cols-3">
             {SHARED_VALUES.map((val, idx) => (
               <MotionItem key={val.title} className="h-full">
-                <div className="card-interactive h-full rounded-md border border-theme-border bg-theme-surface p-6 hover:border-brand-primary/45">
-                  <div className="font-[family-name:var(--font-poppins)] text-xs font-bold tracking-[0.12em] text-accent-icon">
+                <div className="card-interactive h-full rounded-md border border-[#C4D0B8] bg-white p-6 hover:border-[#244B35]/45">
+                  <div className="font-[family-name:var(--font-poppins)] text-xs font-bold tracking-[0.12em] text-[#244B35]">
                     0{idx + 1}
                   </div>
-                  <h3 className="mt-2 font-[family-name:var(--font-poppins)] text-lg font-semibold text-theme-heading">
+                  <h3 className="mt-2 font-[family-name:var(--font-poppins)] text-lg font-semibold text-[#244B35]">
                     {val.title}
                   </h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-theme-muted">
+                  <p className="mt-2 text-sm leading-relaxed text-[#737B70]">
                     {val.description}
                   </p>
                 </div>
@@ -193,9 +193,9 @@ export default function FamilyMissionPage() {
       </section>
 
       {/* Community Work Timeline */}
-      <section className="bg-theme-bg py-16 md:py-20">
+      <section className="bg-[#F7F4E9] py-10 sm:py-12 md:py-14">
         <div className="container-editorial">
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
             <MotionReveal className="lg:col-span-5">
               <SectionHeading
                 eyebrow="COMMUNITY WORK EVOLUTION"
@@ -203,14 +203,14 @@ export default function FamilyMissionPage() {
                 description="Key phases documented in Vital India Trust’s source history—connecting community centres, awareness outreach, and emergency relief."
               />
 
-              <div className="mt-8 rounded-md border border-[var(--border-approach)] bg-theme-approach p-6">
-                <span className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.12em] text-[var(--text-approach-num)]">
+              <div className="mt-6 rounded-md border border-[#C4D0B8] bg-[#E6EBD9] p-6">
+                <span className="font-[family-name:var(--font-poppins)] text-xs font-semibold uppercase tracking-[0.12em] text-[#244B35]">
                   Operating Ethos
                 </span>
-                <ul className="mt-4 space-y-3">
+                <ul className="mt-3.5 space-y-2.5">
                   {APPROACH_PILLARS.map((pillar) => (
-                    <li key={pillar.number} className="text-sm text-[var(--text-approach-body)]">
-                      <span className="font-semibold text-[var(--text-approach-num)]">
+                    <li key={pillar.number} className="text-sm text-[#343A32]">
+                      <span className="font-semibold text-[#244B35]">
                         {pillar.number}.
                       </span>{" "}
                       {pillar.title}
@@ -222,22 +222,22 @@ export default function FamilyMissionPage() {
 
             <div className="lg:col-span-7">
               <MotionStagger>
-                <ol className="space-y-5 border-l-2 border-brand-secondary pl-5 sm:pl-6">
+                <ol className="space-y-4 border-l-2 border-[#A8B99A] pl-5 sm:pl-6">
                   {MISSION_TIMELINE.map((step, index) => (
                     <MotionItem key={step.phase}>
                       <li className="relative">
                         <span
-                          className="absolute -left-[27px] top-1.5 flex h-4 w-4 items-center justify-center rounded-full border-2 border-brand-primary bg-theme-surface sm:-left-[31px]"
+                          className="absolute -left-[27px] top-1.5 flex h-4 w-4 items-center justify-center rounded-full border-2 border-[#244B35] bg-white sm:-left-[31px]"
                           aria-hidden="true"
                         />
-                        <div className="card-interactive rounded-md border border-theme-border bg-theme-surface p-5">
-                          <span className="font-[family-name:var(--font-poppins)] text-[11px] font-semibold uppercase tracking-[0.12em] text-link-accent">
+                        <div className="card-interactive rounded-md border border-[#E4E5DA] bg-white p-5">
+                          <span className="font-[family-name:var(--font-poppins)] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#244B35]">
                             Stage 0{index + 1}
                           </span>
-                          <h3 className="mt-1 font-[family-name:var(--font-poppins)] text-base font-semibold text-theme-heading">
+                          <h3 className="mt-1 font-[family-name:var(--font-poppins)] text-base font-semibold text-[#244B35]">
                             {step.phase}
                           </h3>
-                          <p className="mt-2 text-sm leading-relaxed text-theme-muted">
+                          <p className="mt-1.5 text-sm leading-relaxed text-[#737B70]">
                             {step.detail}
                           </p>
                         </div>
