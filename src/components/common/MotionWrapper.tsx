@@ -19,6 +19,10 @@ interface MotionRevealProps {
 
 const EASE_OUT_EXPO: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
+/**
+ * Scroll reveal that keeps opacity visible (never hides text at opacity: 0 on mobile)
+ * while gently animating vertical/horizontal settle as elements enter the viewport.
+ */
 export function MotionReveal({
   children,
   className,
@@ -33,9 +37,9 @@ export function MotionReveal({
 
   const offset =
     direction === "up"
-      ? { y: 14, x: 0 }
+      ? { y: 16, x: 0 }
       : direction === "down"
-        ? { y: -14, x: 0 }
+        ? { y: -16, x: 0 }
         : direction === "left"
           ? { x: 16, y: 0 }
           : direction === "right"
@@ -44,7 +48,7 @@ export function MotionReveal({
 
   return (
     <motion.div
-      initial={{ opacity: 0, ...offset }}
+      initial={{ opacity: 1, ...offset }}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
       viewport={{ once: true, amount: 0.01 }}
       transition={{ duration: 0.42, delay, ease: EASE_OUT_EXPO }}
@@ -66,7 +70,7 @@ const staggerContainerVariants: Variants = {
 };
 
 const staggerItemVariants: Variants = {
-  hidden: { opacity: 0, y: 12 },
+  hidden: { opacity: 1, y: 14 },
   visible: {
     opacity: 1,
     y: 0,

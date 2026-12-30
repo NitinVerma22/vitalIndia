@@ -65,7 +65,7 @@ export function HeroVideoPlayer() {
   };
 
   return (
-    <div className="absolute inset-0 overflow-hidden bg-[#244B35]">
+    <div className="absolute inset-0 z-0 overflow-hidden bg-[#244B35]">
       {/* Instant SSR Poster Fallback so above-the-fold LCP renders immediately */}
       <Image
         src="/images/450-8.jpg"
@@ -119,7 +119,7 @@ export function HeroVideoPlayer() {
           onClick={togglePlayback}
           aria-label={isPlaying ? "Pause background video" : "Play background video"}
           title={isPlaying ? "Pause video" : "Play video"}
-          className="absolute bottom-4 right-4 z-20 inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#F7F4E9]/40 bg-[#244B35]/75 text-[#F7F4E9] backdrop-blur-xs transition-colors hover:bg-[#244B35] sm:bottom-6 sm:right-6"
+          className="absolute right-3 top-3 z-20 inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#F7F4E9]/40 bg-[#244B35]/75 text-[#F7F4E9] backdrop-blur-xs transition-colors hover:bg-[#244B35] md:bottom-6 md:right-6 md:top-auto"
         >
           {isPlaying ? (
             <Pause className="h-4 w-4" aria-hidden="true" />
